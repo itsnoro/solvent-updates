@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f4f1ea">
-<title>Solvent 1.3.1 — update for Android</title>
+<title>Solvent 1.4.0 — update for Android</title>
 <style>
 :root { color-scheme: light; }
 * { box-sizing: border-box; }
@@ -34,21 +34,21 @@ ul.clean { margin: 8px 0 0; padding-left: 20px; }
 <body>
 <div class="wrap">
   <div class="brand"><span class="mark"></span> Solvent</div>
-  <h1>Solvent 1.3.1 for Android</h1>
+  <h1>Solvent 1.4.0 for Android</h1>
   <p class="sub">Every screen in eight languages, on-device AI, fingerprint unlock, a money checkup and a guide that explains the whole system.</p>
 
   <div class="card">
     <div class="eyebrow">Step 1 — Install this update</div>
-    <a class="btn" href="solvent-1.3.1-arm64-v8a.apk" download>Download and install APK (7.5 MB)</a>
-    <a class="btn secondary" href="solvent-1.3.1-universal.apk" download>Universal APK (same app, fallback)</a>
+    <a class="btn" href="solvent-1.4.0-arm64-v8a.apk" download>Download and install APK (7.5 MB)</a>
+    <a class="btn secondary" href="solvent-1.4.0-universal.apk" download>Universal APK (same app, fallback)</a>
     <p class="meta">Signed with the same release key as earlier versions, so it installs over your current Solvent and keeps your data. If Android asks, allow “Install unknown apps” for your browser or Files app, then open the downloaded file and confirm the update.</p>
-    <p class="meta">SHA-256: <code>49c4b664fbebbfab747812875a704da2cd1d6699fa6b00cc6ce4f3ee5572cefb</code></p>
+    <p class="meta">SHA-256: <code>e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb</code></p>
   </div>
 
   <div class="card good">
     <div class="eyebrow">Step 2 — Automatic updates from now on</div>
     <ol>
-      <li>Install version 1.3.1 once. From then on, Solvent quietly checks this signed update channel every time it opens.</li>
+      <li>Install version 1.4.0 once. From then on, Solvent quietly checks this signed update channel every time it opens.</li>
       <li>If a newer version exists, an <strong>Update</strong> button appears at the top of the app. Tap it to review, download and install. If there is no update, nothing is shown.</li>
       <li>You can also check manually in <strong>More → Settings → Updates &amp; about</strong>. The manifest address below is built in and can be replaced there if you ever self-host updates.</li>
     </ol>
@@ -57,9 +57,9 @@ ul.clean { margin: 8px 0 0; padding-left: 20px; }
   </div>
 
   <div class="card">
-    <div class="eyebrow">What is new in 1.3.1</div>
+    <div class="eyebrow">What is new in 1.4.0</div>
     <ul class="clean">
-      <li>Debt due dates now drive payoff projections: a debt with due day 31 and one payment left is projected to be paid on Dec 31, 2026 instead of Jan 25, 2027. The Debt-free date and per-debt payoff dates update automatically.</li><li>Debt cards now show the actual Next due date alongside a clearly labeled Projected payoff, and the Edit debt sheet previews the next due date as you change Due day of month (for example, day 31 shows Dec 31, 2026).</li><li>Clarified the Edit debt fields: Term months is optional and only estimates a fixed-term loan payment, not the due date. Days 29 to 31 automatically fall on the last day of shorter months.</li><li>Fixed broken placeholders in several translated screens (debt payment currency, exchange-rate prompts, reconcile and fee labels, goal progress, obligation names) that could show raw text like {deuda.moneda} in Spanish or Chinese, and improved debt terminology across all languages.</li>
+      <li>Complete visual redesign: a cool slate and indigo palette, alabaster light theme and deep navy dark theme, elevated white cards, softer typography and spacing across every screen.</li><li>New Home overview: Today / Week / Cycle switcher, main spend or safe-to-spend figure with a compact 7-day spending chart, category breakdown with bars and percentages plus See All, Money in / Money out tiles with previous-period deltas, a goal, debt or cycle status card with status pill, Your money totals, Recent activity and Coming up.</li><li>Purchase titles: Quick Log now has a prominent Item / purchase title field alongside store, category, wallet, date, note, splits and Essential. Home and Activity rows lead with what was bought (store, category and date as context); legacy rows fall back to note, category or store without changing stored data. CSV import/export and transaction details support titles too.</li><li>Navigation: the bottom bar is now Home, Activity, a centered + button, Plan and More. The + button opens Quick add for expense, income, transfer, bill, debt/loan and goal contribution using the existing editors and contribution sheet. Simulate moved into More and remains available from Home's Can I afford? and ?tab=simulate.</li><li>Arabic and RTL polish: logical layout properties, mirrored icons, progress rings and trend icons, BiDi isolation for amounts, percentages, dates and mixed-language names (dir=auto, unicode-bidi), Arabic-friendly typography with comfortable line height and no forced uppercase, verified by Arabic and Japanese audits.</li><li>Everything else is preserved: calculations, validation, persistence, screens and features are untouched; 61 unit tests, i18n (2,259 keys x 7 locales), schema/currency, no-emoji checks and all Playwright suites pass.</li>
     </ul>
   </div>
 

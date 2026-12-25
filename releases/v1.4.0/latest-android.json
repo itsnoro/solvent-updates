@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "versionName": "1.4.0",
+  "versionCode": 1040000,
+  "publishedAt": "2026-12-25T18:50:40Z",
+  "minSdk": 26,
+  "priority": "normal",
+  "releaseNotes": {
+    "en": [
+      "Complete visual redesign: a cool slate and indigo palette, alabaster light theme and deep navy dark theme, elevated white cards, softer typography and spacing across every screen.",
+      "New Home overview: Today / Week / Cycle switcher, main spend or safe-to-spend figure with a compact 7-day spending chart, category breakdown with bars and percentages plus See All, Money in / Money out tiles with previous-period deltas, a goal, debt or cycle status card with status pill, Your money totals, Recent activity and Coming up.",
+      "Purchase titles: Quick Log now has a prominent Item / purchase title field alongside store, category, wallet, date, note, splits and Essential. Home and Activity rows lead with what was bought (store, category and date as context); legacy rows fall back to note, category or store without changing stored data. CSV import/export and transaction details support titles too.",
+      "Navigation: the bottom bar is now Home, Activity, a centered + button, Plan and More. The + button opens Quick add for expense, income, transfer, bill, debt/loan and goal contribution using the existing editors and contribution sheet. Simulate moved into More and remains available from Home's Can I afford? and ?tab=simulate.",
+      "Arabic and RTL polish: logical layout properties, mirrored icons, progress rings and trend icons, BiDi isolation for amounts, percentages, dates and mixed-language names (dir=auto, unicode-bidi), Arabic-friendly typography with comfortable line height and no forced uppercase, verified by Arabic and Japanese audits.",
+      "Everything else is preserved: calculations, validation, persistence, screens and features are untouched; 61 unit tests, i18n (2,259 keys x 7 locales), schema/currency, no-emoji checks and all Playwright suites pass."
+    ],
+    "fr": [
+      "Refonte visuelle complète : palette ardoise et indigo, thème clair albâtre et thème sombre bleu nuit profond, cartes blanches en relief, typographie et espacements plus doux sur tous les écrans.",
+      "Nouvel accueil : sélecteur Aujourd'hui / Semaine / Cycle, grand montant (dépense ou disponible aujourd'hui) avec mini-graphique des 7 derniers jours, répartition par catégorie avec barres et pourcentages + Tout voir, tuiles Encaissements / Décaissements avec évolution par rapport à la période précédente, carte de statut (objectif, dette ou cycle) avec pastille d'état, totaux Votre argent, Activité récente et À venir.",
+      "Titres d'achat : l'enregistrement rapide comporte un champ visible Article / intitulé de l'achat à côté du magasin, de la catégorie, du portefeuille, de la date, de la note, des fractionnements et du flag Essentiel. L'accueil et l'activité affichent d'abord ce qui a été acheté (magasin, catégorie, date en contexte) ; les anciennes lignes se rabattent sur la note, la catégorie ou le magasin sans modifier les données. L'import/export CSV et le détail des transactions prennent aussi en charge les titres.",
+      "Navigation : la barre du bas devient Accueil, Activité, + centré, Plan, Plus. Le bouton + ouvre Ajout rapide pour dépense, revenu, transfert, facture, dette/prêt et versement à un objectif (en ouvrant les éditeurs et la feuille de versement existants). Simuler passe dans Plus et reste accessible par « Puis-je me le permettre ? » et ?tab=simulate.",
+      "Arabe et RTL : propriétés logiques, icônes, anneaux de progression et flèches de tendance inversés, isolation BiDi des montants, pourcentages, dates et noms mixtes (dir=auto, unicode-bidi), typographie arabe avec interligne confortable et sans majuscules forcées, vérifiée par les audits arabe et japonais.",
+      "Tout le reste est conservé : calculs, validations, persistance, écrans et fonctionnalités inchangés ; 61 tests unitaires, i18n (2 259 clés x 7 langues), schéma/devises, sans emoji et toutes les suites Playwright réussissent."
+    ],
+    "es": [
+      "Rediseño visual completo: paleta de pizarra e índigo, tema claro alabastro y tema oscuro azul noche, tarjetas blancas elevadas, tipografía y espaciado más suaves en todas las pantallas.",
+      "Nueva pantalla de inicio: selector Hoy / Semana / Ciclo, cifra principal (gasto o disponible hoy) con minigráfico de los últimos 7 días, desglose por categoría con barras y porcentajes + Ver todo, tarjetas de Ingresos / Gastos con variación frente al periodo anterior, tarjeta de estado (meta, deuda o ciclo) con indicador, totales de Su dinero, Actividad reciente y Próximamente.",
+      "Títulos de compra: el registro rápido incluye un campo destacado Artículo / título de la compra junto a tienda, categoría, cartera, fecha, nota, divisiones y marca Esencial. Inicio y Actividad muestran primero lo comprado (tienda, categoría y fecha como contexto); los registros antiguos usan la nota, la categoría o la tienda sin modificar los datos guardados. La importación/exportación CSV y el detalle de transacciones también admiten títulos.",
+      "Navegación: la barra inferior pasa a Inicio, Actividad, + central, Plan y Más. El botón + abre Añadir rápido para gasto, ingreso, transferencia, factura, deuda/préstamo y aporte a una meta (abriendo los editores y la hoja de aportes existentes). Simular pasa a Más y sigue disponible desde «¿Puedo permitírmelo?» y ?tab=simulate.",
+      "Árabe y RTL: propiedades lógicas, iconos, anillos de progreso y flechas de tendencia invertidos, aislamiento BiDi de importes, porcentajes, fechas y nombres mixtos (dir=auto, unicode-bidi), tipografía árabe con interlineado cómodo y sin mayúsculas forzadas, verificado con auditorías en árabe y japonés.",
+      "Todo lo demás se conserva: cálculos, validaciones, persistencia, pantallas y funciones intactos; 61 pruebas unitarias, i18n (2.259 claves x 7 idiomas), esquema/monedas, sin emoji y todas las suites de Playwright pasan."
+    ],
+    "ar": [
+      "إعادة تصميم بصرية كاملة: لوحة ألوان slate وأنديغو هادئة، سمة فاتحة بلون الألباستر وسمة داكنة بكحلي عميق، بطاقات بيضاء مرتفعة، وخطوط ومسافات أكثر راحة في جميع الشاشات.",
+      "واجهة رئيسية جديدة: مبدّل اليوم / الأسبوع / الدورة، ورقم رئيسي (المصروف أو الآمن للإنفاق اليوم) مع مخطط مصغّر لآخر 7 أيام، وتوزيع حسب الفئة بأشرطة ونسب مع «عرض الكل»، وبطاقتا الأموال الداخلة / الخارجة مع نسبة التغير عن الفترة السابقة، وبطاقة حالة (هدف أو دين أو دورة) مع شارة حالة، وإجماليات «أموالك»، و«النشاط الأخير»، و«القادم قريبًا».",
+      "عناوين المشتريات: يتضمن التسجيل السريع حقلًا بارزًا «السلعة / عنوان الشراء» إلى جانب المتجر والفئة والمحفظة والتاريخ والملاحظة والتقسيمات ووسم «أساسي». تعرض الرئيسية والنشاط أولًا ما تم شراؤه (المتجر والفئة والتاريخ كسياق)، وتعتمد السجلات القديمة على الملاحظة أو الفئة أو المتجر دون تعديل البيانات المخزنة. كما يدعم استيراد/تصدير CSV وتفاصيل المعاملة العناوين.",
+      "التنقل: الشريط السفلي أصبح الرئيسية، النشاط، زر + في المنتصف، الخطة، المزيد. يفتح زر + قائمة «إضافة سريعة» للمصروف والدخل والتحويل والفاتورة والدين/القرض والمساهمة في هدف (بفتح المحررات ونافذة المساهمة الحالية). انتقلت «محاكاة» إلى «المزيد» وتبقى متاحة من «هل أستطيع تحمّله؟» ومن ?tab=simulate.",
+      "العربية واتجاه RTL: خصائص منطقية، وعكس الأيقونات وحلقات التقدم وأسهم الاتجاه، وعزل BiDi للمبالغ والنسب والتواريخ والأسماء المختلطة (dir=auto وunicode-bidi)، وخط عربي بارتفاع سطر مريح دون تحويل لحالة الأحرف، مع التحقق عبر تدقيقَي العربية واليابانية.",
+      "كل ما عدا ذلك محفوظ: الحسابات والتحقق والتخزين والشاشات والميزات دون تغيير؛ 61 اختبارًا للوحدة، والترجمة (2,259 مفتاحًا x 7 لغات)، والمخطط/العملات، وفحص عدم استخدام الرموز التعبيرية، وجميع حزم Playwright ناجحة."
+    ],
+    "de": [
+      "Vollständiges visuelles Redesign: Schiefer-Indigo-Palette, helles Alabaster-Theme und dunkles Nachtblau-Theme, erhabene weiße Karten, weichere Typografie und Abstände auf allen Ansichten.",
+      "Neue Startübersicht: Umschalter Heute / Woche / Zyklus, große Kennzahl (Ausgaben bzw. heute verfügbar) mit 7-Tage-Minidiagramm, Kategorieaufschlüsselung mit Balken und Prozenten + Alle anzeigen, Kacheln Einnahmen / Ausgaben mit Veränderung zur Vorperiode, Statuskarte (Ziel, Schulden oder Zyklus) mit Status-Pille, Summen unter Ihr Geld, Letzte Aktivität und Demnächst.",
+      "Kauftitel: Beim Schnellerfassen gibt es ein hervorgehobenes Feld Artikel / Bezeichnung des Einkaufs neben Geschäft, Kategorie, Geldbörse, Datum, Notiz, Splits und Essenziell. Start und Aktivität zeigen zuerst das Gekaufte (Geschäft, Kategorie und Datum als Kontext); ältere Einträge greifen ohne Datenänderung auf Notiz, Kategorie oder Geschäft zurück. CSV-Import/Export und Transaktionsdetails unterstützen Titel ebenfalls.",
+      "Navigation: Die untere Leiste ist jetzt Start, Aktivität, zentrales +, Plan, Mehr. Das + öffnet Schnell hinzufügen für Ausgabe, Einnahme, Überweisung, Rechnung, Schuld/Kredit und Zielbeitrag (mit den bestehenden Editoren und dem Beitrags-Dialog). Simulieren liegt jetzt unter Mehr und bleibt über „Kann ich mir das leisten?“ und ?tab=simulate erreichbar.",
+      "Arabisch und RTL: logische Eigenschaften, gespiegelte Symbole, Fortschrittsringe und Trendpfeile, BiDi-Isolation für Beträge, Prozente, Daten und gemischtsprachige Namen (dir=auto, unicode-bidi), arabische Typografie mit komfortabler Zeilenhöhe ohne Großschreibung, geprüft durch Arabisch- und Japanisch-Audits.",
+      "Alles andere bleibt erhalten: Berechnungen, Validierung, Speicherung, Ansichten und Funktionen unverändert; 61 Unit-Tests, i18n (2.259 Schlüssel x 7 Sprachen), Schema/Währungen, kein Emoji und alle Playwright-Suiten bestehen."
+    ],
+    "zh-Hans": [
+      "全面视觉重构：采用冷峻的石板蓝与靛蓝色系，浅色雪花石膏主题与深海军蓝深色主题，白色悬浮卡片，所有界面的字体与间距更柔和。",
+      "全新首页概览：今日 / 本周 / 周期 切换，主数字（支出或今日可安心花费）配最近 7 天迷你趋势图，按类别显示进度条与百分比的支出明细及「查看全部」，收入 / 支出对比卡片（含较上一周期变化），目标、债务或周期状态卡片与状态标签，「您的钱」合计，最近记录与即将到来。",
+      "购买标题：快速记账新增醒目的「商品 / 购买标题」字段，同时保留商店、类别、钱包、日期、备注、拆分与「必要」标记。首页和明细优先显示买的是什么（商店、类别、日期作为辅助信息）；旧记录依次回退到备注、类别或商店，且不改动已存数据。CSV 导入导出与交易详情也支持标题。",
+      "导航：底栏调整为首页、明细、居中 +、计划、更多。+ 按钮打开「快速添加」，可记录支出、收入、转账、账单、债务/贷款和存入目标（直接打开现有编辑器和存入面板）。模拟功能移至「更多」，仍可从首页「我买得起吗？」与 ?tab=simulate 进入。",
+      "阿拉伯语与 RTL：全面使用逻辑属性，镜像图标、进度环与趋势箭头，使用 dir=auto 与 unicode-bidi 隔离金额、百分比、日期和混合语言名称，阿拉伯语字体行高舒适且不做强制大写，并通过阿拉伯语与日语审查。",
+      "其余全部保留：计算、校验、持久化、界面与功能均未改动；61 个单元测试、国际化（2,259 个键 x 7 种语言）、数据库结构与货币、无表情符号检查及全部 Playwright 测试均通过。"
+    ],
+    "zh-Hant": [
+      "全面視覺重構：採用沉穩的石板藍與靛藍色系，淺色雪花石膏主題與深海軍藍深色主題，白色懸浮卡片，所有介面的字體與間距更柔和。",
+      "全新首頁概覽：今日 / 本週 / 週期 切換，主數字（支出或今日可安心花費）搭配最近 7 天迷你趨勢圖，按類別顯示進度條與百分比的支出明細及「查看全部」，收入 / 支出對比卡片（含較上一週期變化），目標、債務或週期狀態卡片與狀態標籤，「您的錢」合計，最近紀錄與即將到來。",
+      "購買標題：快速記帳新增醒目的「商品 / 購買標題」欄位，同時保留商店、類別、錢包、日期、備註、拆分與「必要」標記。首頁和明細優先顯示買了什麼（商店、類別、日期作為輔助資訊）；舊紀錄依序回退到備註、類別或商店，且不改動已存資料。CSV 匯入匯出與交易詳情也支援標題。",
+      "導覽：底欄調整為首頁、明細、置中 +、計畫、更多。+ 按鈕開啟「快速新增」，可記錄支出、收入、轉帳、帳單、債務/貸款和存入目標（直接開啟現有編輯器與存入面板）。模擬功能移至「更多」，仍可從首頁「我買得起嗎？」與 ?tab=simulate 進入。",
+      "阿拉伯語與 RTL：全面使用邏輯屬性，鏡像圖示、進度環與趨勢箭頭，使用 dir=auto 與 unicode-bidi 隔離金額、百分比、日期與混合語名稱，阿拉伯語字體行高舒適且不強制大寫，並通過阿拉伯語與日語審查。",
+      "其餘全部保留：計算、驗證、持久化、介面與功能均未改動；61 個單元測試、國際化（2,259 個鍵 x 7 種語言）、資料庫結構與貨幣、無表情符號檢查及全部 Playwright 測試均通過。"
+    ],
+    "ja": [
+      "全面ビジュアルリニューアル：落ち着いたスレート＆インディゴの配色、明るいアラバスター調のライトテーマと深いネイビーのダークテーマ、浮かぶ白いカード、全画面でやわらかな文字組みと余白。",
+      "新しいホーム概要：今日 / 今週 / サイクル の切り替え、7 日間のミニ支出グラフ付きのメイン金額（支出または今日使える金額）、棒グラフと割合のカテゴリ別内訳＋「すべて見る」、前期間比付きの収入 / 支出タイル、目標・負債・サイクルのステータスカードと状態ラベル、「あなたのお金」の合計、最近の記録、これからの予定。",
+      "購入タイトル：クイック記録に「品名 / 購入タイトル」欄を追加し、店舗・カテゴリ・財布・日付・メモ・分割・必須フラグはそのまま保持。ホームと履歴では買ったものを主役にし、店舗・カテゴリ・日付を補足として表示します。古い記録はメモ、カテゴリ、店舗の順にフォールバックし、保存データは変更しません。CSV 入出力と取引詳細もタイトルに対応。",
+      "ナビゲーション：下部バーはホーム、履歴、中央の +、プラン、その他 に整理。+ は「クイック追加」を開き、支出・収入・振替・請求書・負債/ローン・目標への積み立てを既存の編集画面や積み立てシートで記録できます。シミュレートは「その他」に移動し、ホームの「買えるか確認」と ?tab=simulate からも利用可能です。",
+      "アラビア語と RTL：論理プロパティを徹底し、アイコン・進捗リング・傾向矢印を反転、金額・割合・日付・混在した名称を dir=auto と unicode-bidi で分離、行間をゆったり取ったアラビア語向け書体で大文字化を抑制し、アラビア語・日本語監査で確認。",
+      "その他はすべて維持：計算、検証、保存、画面、機能は変更なし。単体テスト 61 件、i18n（2,259 キー x 7 言語）、スキーマ/通貨、絵文字チェック、すべての Playwright スイートが成功しています。"
+    ]
+  },
+  "apks": [
+    {
+      "abi": "arm64-v8a",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.4.0/solvent-1.4.0-arm64-v8a.apk",
+      "mirrors": [],
+      "size": 7831751,
+      "sha256": "e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb",
+      "minSdk": 26
+    },
+    {
+      "abi": "universal",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.4.0/solvent-1.4.0-universal.apk",
+      "mirrors": [],
+      "size": 7831751,
+      "sha256": "e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb",
+      "minSdk": 26
+    }
+  ]
+}
