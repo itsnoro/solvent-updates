@@ -1,92 +1,76 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionName": "1.3.0",
-  "versionCode": 1030000,
-  "publishedAt": "2026-12-25T15:10:14Z",
+  "versionName": "1.3.1",
+  "versionCode": 1030100,
+  "publishedAt": "2026-12-25T16:45:51Z",
   "minSdk": 26,
   "priority": "normal",
   "releaseNotes": {
     "en": [
-      "A calmer Home: one clear number (Safe to spend today), a short reason, and two actions, followed by Your money, Coming up and your main goal. Extra chips, formula cards and instruction blocks were removed from Home.",
-      "Your money now shows three totals at a glance: total in wallets, available to spend, and set aside, including money saved in goal envelopes. A goal contribution moves money from available to set aside; it does not disappear.",
-      "\"How today's amount is calculated\" explains the number in plain steps: cash you have now, bills due before your next income (including overdue ones), what is left per day, and what happens next. The full cycle math is still there under one optional toggle.",
-      "Fixed a calculation gap: bills entered after their due date within the current cycle are now generated and reserved as overdue, so they are counted before your next income. Fixed the goal projected finish date (shown one month early) and stopped onboarding from creating an empty emergency goal with a zero target.",
-      "Simplified More and onboarding: setup details are collapsed under App details, headings and subtitles are shorter, and the duplicate Continue button on the storage step is gone.",
-      "Polished key Home, breakdown and onboarding wording in all eight languages, including clearer terms for set aside, coming up and available money."
+      "Debt due dates now drive payoff projections: a debt with due day 31 and one payment left is projected to be paid on Dec 31, 2026 instead of Jan 25, 2027. The Debt-free date and per-debt payoff dates update automatically.",
+      "Debt cards now show the actual Next due date alongside a clearly labeled Projected payoff, and the Edit debt sheet previews the next due date as you change Due day of month (for example, day 31 shows Dec 31, 2026).",
+      "Clarified the Edit debt fields: Term months is optional and only estimates a fixed-term loan payment, not the due date. Days 29 to 31 automatically fall on the last day of shorter months.",
+      "Fixed broken placeholders in several translated screens (debt payment currency, exchange-rate prompts, reconcile and fee labels, goal progress, obligation names) that could show raw text like {deuda.moneda} in Spanish or Chinese, and improved debt terminology across all languages."
     ],
     "fr": [
-      "Un accueil plus apaisé : un chiffre clair (Dépense sûre aujourd'hui), une raison courte et deux actions, puis Votre argent, À venir et votre objectif principal. Les puces, cartes de formules et blocs d'instructions en trop ont été retirés de l'accueil.",
-      "Votre argent affiche désormais trois totaux d'un coup d'œil : total des portefeuilles, argent disponible et mis de côté, y compris l'épargne des enveloppes d'objectifs. Un versement à un objectif fait passer l'argent du disponible au mis de côté ; il ne disparaît pas.",
-      "« Comment est calculé le montant d'aujourd'hui » explique le chiffre en étapes simples : l'argent que vous avez maintenant, les factures à payer avant votre prochain revenu (y compris celles en retard), ce qui reste par jour et la suite. Le calcul complet du cycle reste disponible sous un seul volet facultatif.",
-      "Correction d'un oubli de calcul : les factures saisies après leur échéance dans le cycle en cours sont désormais créées et réservées comme en retard, donc comptées avant votre prochain revenu. Correction de la date de fin prévue des objectifs (affichée un mois trop tôt) et l'onboarding ne crée plus d'objectif d'urgence vide à cible nulle.",
-      "Plus et l'onboarding simplifiés : les détails de configuration sont repliés sous Détails de l'application, les titres et sous-titres sont plus courts, et le bouton Continuer en double de l'étape de stockage a été supprimé.",
-      "Reformulation des principaux textes de l'accueil, du détail et de l'onboarding dans les huit langues, avec des termes plus clairs pour le montant mis de côté, les échéances à venir et l'argent disponible."
+      "Les dates d'échéance guident désormais les projections de remboursement : une dette due le 31 avec un seul paiement restant est prévue au 31 décembre 2026 plutôt qu'au 25 janvier 2027. La date de fin des dettes et les dates de remboursement par dette se mettent à jour automatiquement.",
+      "Les cartes de dette affichent maintenant la véritable prochaine échéance ainsi qu'un « Remboursement prévu » clairement libellé, et la fiche Modifier la dette prévisualise la prochaine échéance quand vous changez le jour d'échéance du mois (par exemple, jour 31 affiche 31 déc. 2026).",
+      "Champs de la fiche Modifier la dette clarifiés : Durée (mois) est facultative et sert seulement à estimer la mensualité d'un prêt à durée fixe, pas à fixer la date d'échéance. Les jours 29 à 31 tombent automatiquement le dernier jour des mois plus courts.",
+      "Correction des variables cassées dans plusieurs écrans traduits (devise du paiement de dette, taux de change, libellés de rapprochement et de frais, progression d'objectif, noms d'obligations) qui pouvaient afficher du texte brut comme {deuda.moneda} en espagnol ou en chinois, et amélioration de la terminologie des dettes dans toutes les langues."
     ],
     "es": [
-      "Un inicio más tranquilo: una cifra clara (Seguro para gastar hoy), un motivo breve y dos acciones, seguidos de Su dinero, Próximamente y su meta principal. Se quitaron chips, tarjetas de fórmulas y bloques de instrucciones que sobraban.",
-      "Su dinero muestra ahora tres totales de un vistazo: total en billeteras, disponible para gastar y apartado, incluido lo ahorrado en sobres de metas. Aportar a una meta pasa el dinero de disponible a apartado; no desaparece.",
-      "«Cómo se calcula el monto de hoy» explica la cifra en pasos sencillos: efectivo que tiene ahora, facturas que vencen antes de su próximo ingreso (incluidas las atrasadas), lo que queda por día y lo que sigue. El cálculo completo del ciclo sigue disponible en un solo desplegable opcional.",
-      "Corregido un hueco de cálculo: las facturas ingresadas después de su vencimiento dentro del ciclo actual ahora se crean y reservan como atrasadas, por lo que se cuentan antes de su próximo ingreso. Corregida la fecha de finalización prevista de las metas (se mostraba un mes antes) y el onboarding ya no crea una meta de emergencia vacía con objetivo cero.",
-      "Más y el onboarding más simples: los detalles de configuración están plegados en Detalles de la aplicación, los títulos y subtítulos son más cortos y se eliminó el botón Continuar duplicado del paso de almacenamiento.",
-      "Textos principales del inicio, el desglose y el onboarding revisados en los ocho idiomas, con términos más claros para apartado, próximamente y dinero disponible."
+      "Los días de vencimiento ahora determinan las proyecciones de pago: una deuda que vence el día 31 y tiene un solo pago pendiente se proyecta para el 31 de diciembre de 2026 en lugar del 25 de enero de 2027. La fecha de fin de deudas y las fechas de pago por deuda se actualizan automáticamente.",
+      "Las tarjetas de deuda muestran ahora la fecha real del próximo vencimiento junto a un «Pago final previsto» claramente etiquetado, y la hoja Editar deuda muestra una vista previa del próximo vencimiento al cambiar el día de vencimiento del mes (por ejemplo, el día 31 muestra el 31 de diciembre de 2026).",
+      "Campos de Editar deuda más claros: Plazo (meses) es opcional y solo sirve para estimar la cuota de un préstamo a plazo fijo, no para la fecha de vencimiento. Los días 29 a 31 caen automáticamente en el último día de los meses más cortos.",
+      "Corregidos marcadores rotos en varias pantallas traducidas (moneda del pago de deuda, tipo de cambio, etiquetas de conciliación y comisiones, progreso de metas, nombres de obligaciones) que podían mostrar texto sin traducir como {deuda.moneda} en español o chino, y mejorada la terminología de deudas en todos los idiomas."
     ],
     "ar": [
-      "واجهة رئيسية أهدأ: رقم واحد واضح (الآمن للإنفاق اليوم)، وسبب مختصر، وزران رئيسيان، ثم «أموالك» و«القادم قريبًا» وهدفك الرئيسي. أُزيلت الشرائح وبطاقات الصيغ وكتل التعليمات الزائدة من الرئيسية.",
-      "يعرض «أموالك» الآن ثلاثة إجماليات بنظرة واحدة: الإجمالي في المحافظ، والمتاح للإنفاق، والمجنّب للمدخرات، بما يشمل المال المدخر في مظاريف الأهداف. نقل المساهمة إلى الهدف ينقل المال من المتاح إلى المجنّب؛ ولا يختفي.",
-      "تشرح نافذة «كيف يُحتسب مبلغ اليوم» الرقم بخطوات مبسطة: النقد الذي لديك الآن، والفواتير المستحقة قبل دخلك القادم (بما فيها المتأخرة)، والمتبقي يوميًا، وما سيحدث بعد ذلك. ويبقى حساب الدورة الكامل متاحًا خلف زر عرض اختياري واحد.",
-      "إصلاح ثغرة حسابية: الفواتير التي تُدخل بعد تاريخ استحقاقها ضمن الدورة الحالية تُنشأ الآن وتُحجز كمتأخرة، فتُحتسب قبل دخلك القادم. وصُحّح تاريخ الإنجاز المتوقع للأهداف (كان يظهر قبل موعده بشهر)، ولم يعد الإعداد الأولي ينشئ هدف طوارئ فارغًا بقيمة صفر.",
-      "تبسيط شاشة «المزيد» والإعداد الأولي: تفاصيل الإعداد مطوية تحت «تفاصيل التطبيق»، والعناوين والعناوين الفرعية أقصر، وأُزيل زر «متابعة» المكرر في خطوة التخزين.",
-      "تحسين صياغة النصوص الأساسية في الرئيسية والتفصيل والإعداد الأولي بجميع اللغات الثماني، بمصطلحات أوضح للمبلغ المجنّب والقادم قريبًا والمال المتاح."
+      "أصبح يوم الاستحقاق أساسًا لتوقعات السداد: الدين المستحق يوم 31 وبقيت عليه دفعة واحدة يُتوقع سداده في 31 ديسمبر 2026 بدلًا من 25 يناير 2027. ويُحدَّث تاريخ الخلو من الديون وتواريخ السداد لكل دين تلقائيًا.",
+      "تعرض بطاقات الديون الآن تاريخ الاستحقاق القادم الفعلي إلى جانب «السداد المتوقع» بعنوان واضح، وتعرض نافذة تعديل الدين معاينة لتاريخ الاستحقاق القادم عند تغيير يوم الاستحقاق في الشهر (مثلًا اليوم 31 يعرض 31 ديسمبر 2026).",
+      "توضيح حقول تعديل الدين: «مدة القرض (أشهر)» اختيارية وتُستخدم فقط لتقدير قسط قرض بمدة ثابتة، وليست تاريخ الاستحقاق. والأيام 29 إلى 31 تقع تلقائيًا في آخر يوم من الأشهر الأقصر.",
+      "إصلاح متغيرات معطوبة في عدة شاشات مترجمة (عملة دفعة الدين، وعبارات سعر الصرف، وتسميات المطابقة والرسوم، وتقدم الهدف، وأسماء الالتزامات) كانت قد تعرض نصًا خامًا مثل {deuda.moneda} بالإسبانية أو الصينية، وتحسين مصطلحات الديون في جميع اللغات."
     ],
     "de": [
-      "Ruhigerer Start: eine klare Zahl (Heute sicher verfügbar), ein kurzer Grund und zwei Aktionen, danach Ihr Geld, Demnächst und Ihr Hauptziel. Überflüssige Chips, Formelkarten und Anleitungsblöcke wurden vom Startbildschirm entfernt.",
-      "Unter Ihr Geld sehen Sie jetzt drei Summen auf einen Blick: Gesamt in den Geldbörsen, verfügbar zum Ausgeben und zurückgelegt, einschließlich des für Ziele gesparten Geldes. Ein Zielbeitrag verschiebt Geld von „verfügbar“ nach „zurückgelegt“; es verschwindet nicht.",
-      "„So wird der heutige Betrag berechnet“ erklärt die Zahl in einfachen Schritten: Bargeld, das Sie jetzt haben, Rechnungen vor Ihrem nächsten Einkommen (auch überfällige), was pro Tag übrig bleibt und wie es weitergeht. Die vollständige Zyklusrechnung bleibt hinter einem optionalen Aufklapper verfügbar.",
-      "Berechnungslücke behoben: Rechnungen, die innerhalb des laufenden Zyklus nach ihrem Fälligkeitsdatum eingegeben werden, werden jetzt als überfällig angelegt und zurückgelegt und damit vor Ihrem nächsten Einkommen gezählt. Das voraussichtliche Zieldatum von Zielen wurde korrigiert (es wurde einen Monat zu früh angezeigt), und das Onboarding legt kein leeres Notfallziel mit Zielwert null mehr an.",
-      "Mehr und das Onboarding sind einfacher: Einrichtungsdetails liegen zusammengeklappt unter App-Details, Überschriften und Untertitel sind kürzer, und die doppelte Schaltfläche „Weiter“ im Speicherschritt wurde entfernt.",
-      "Wichtigste Texte auf Start, in der Aufschlüsselung und im Onboarding in allen acht Sprachen überarbeitet, mit klareren Begriffen für Zurückgelegtes, Demnächst und verfügbares Geld."
+      "Fälligkeitstage bestimmen jetzt die Tilgungsprognose: Eine Schuld mit Fälligkeit am 31. und nur einer ausstehenden Zahlung wird auf den 31. Dezember 2026 statt auf den 25. Januar 2027 prognostiziert. Das Datum „Schuldenfrei am“ und die Tilgungsdaten je Schuld werden automatisch aktualisiert.",
+      "Schuldkarten zeigen jetzt den tatsächlichen nächsten Fälligkeitstermin neben einem klar beschrifteten „Voraussichtlich getilgt“, und im Dialog „Schuld bearbeiten“ wird der nächste Fälligkeitstermin als Vorschau angezeigt, wenn Sie den Fälligkeitstag ändern (z. B. zeigt Tag 31 den 31. Dezember 2026).",
+      "Felder in „Schuld bearbeiten“ klarer: Laufzeit (Monate) ist optional und dient nur der Schätzung einer Darlehensrate bei fester Laufzeit, nicht dem Fälligkeitstag. Die Tage 29 bis 31 fallen automatisch auf den letzten Tag kürzerer Monate.",
+      "Defekte Platzhalter in mehreren übersetzten Ansichten behoben (Währung der Schuldenzahlung, Wechselkurs-Hinweise, Abgleich- und Gebührenbezeichnungen, Zielfortschritt, Verpflichtungsnamen), die rohen Text wie {deuda.moneda} auf Spanisch oder Chinesisch anzeigen konnten, und Schuldenbegriffe in allen Sprachen verbessert."
     ],
     "zh-Hans": [
-      "更清爽的首页：一个清晰的数字（今日可安心花费）、一句简短原因和两个主要操作，下面依次是「您的钱」「即将到来」和主要目标。首页移除了多余的快捷标签、公式卡片和说明块。",
-      "「您的钱」现在一眼显示三项合计：钱包总额、可自由支配和已预留（包括目标信封里存下的钱）。向目标存入只是把钱从可支配转为已预留，并不会消失。",
-      "「今天的金额是如何计算的」用简单步骤说明：手头现金、下次收入到账前到期的账单（包括已逾期的）、每天剩下多少，以及接下来会发生什么。完整周期计算仍收在一个可展开的选项里。",
-      "修复计算遗漏：在当前周期内、过了到期日才录入的账单，现在会生成并按逾期预留，因此在下次收入前也会计入。修正目标预计完成日期（此前显示早了一个月），并避免引导流程创建一个目标为零的空应急目标。",
-      "简化「更多」和引导流程：设置详情收进「应用详情」，标题和副标题更短，并移除了存储步骤中重复的「继续」按钮。",
-      "润色了八种语言中首页、明细和引导流程的关键文案，让「已预留」「即将到来」「可用现金」等说法更自然清楚。"
+      "还款预测现在按到期日计算：一笔到期日为 31 日、只剩一期还款的债务，预计还清日期为 2026 年 12 月 31 日，而不是 2027 年 1 月 25 日。「预计还清」日期和每笔债务的还清日期会自动更新。",
+      "债务卡片现在同时显示真实的「下次到期日」和标注清楚的「预计还清」；在「编辑债务」中修改「每月还款日」时，会即时预览下次到期日（例如填 31 会显示 2026 年 12 月 31 日）。",
+      "「编辑债务」字段说明更清楚：「期限（月）」为可选项，仅用于估算固定期限贷款的每月还款额，不代表到期日。29 至 31 日在较短月份会自动落在当月最后一天。",
+      "修复多个已翻译界面中损坏的占位符（债务还款币种、汇率提示、对账与手续费标签、目标进度、账单名称等），此前西班牙语和中文可能显示 {deuda.moneda} 这类原始文本；同时改进了所有语言的债务术语。"
     ],
     "zh-Hant": [
-      "更清爽的首頁：一個清楚的數字（今日可安心花費）、一句簡短原因和兩個主要操作，下面依序是「您的錢」「即將到來」和主要目標。首頁移除了多餘的快捷標籤、公式卡片和說明區塊。",
-      "「您的錢」現在一眼顯示三項合計：錢包總額、可自由支配和已預留（包括目標信封裡存下的錢）。向目標存入只是把錢從可支配轉為已預留，並不會消失。",
-      "「今天的金額是如何計算的」用簡單步驟說明：手頭現金、下次收入到帳前到期的帳單（包括已逾期的）、每天剩下多少，以及接下來會發生什麼。完整週期計算仍收在一個可展開的選項裡。",
-      "修復計算遺漏：在目前週期內、過了到期日才輸入的帳單，現在會建立並按逾期預留，因此在下次收入前也會計入。修正目標預計完成日期（先前顯示早了一個月），並避免引導流程建立一個目標為零的空緊急目標。",
-      "簡化「更多」和引導流程：設定詳情收進「應用詳情」，標題和副標題更短，並移除了儲存步驟中重複的「繼續」按鈕。",
-      "潤飾了八種語言中首頁、明細和引導流程的關鍵文案，讓「已預留」「即將到來」「可用現金」等說法更自然清楚。"
+      "還款預測現在按到期日計算：一筆到期日為 31 日、只剩一期還款的債務，預計還清日期為 2026 年 12 月 31 日，而不是 2027 年 1 月 25 日。「預計還清」日期和每筆債務的還清日期會自動更新。",
+      "債務卡片現在同時顯示真實的「下次到期日」和標示清楚的「預計還清」；在「編輯債務」中修改「每月還款日」時，會即時預覽下次到期日（例如填 31 會顯示 2026 年 12 月 31 日）。",
+      "「編輯債務」欄位說明更清楚：「期限（月）」為可選項，僅用於估算固定期限貸款的每月還款額，不代表到期日。29 至 31 日在較短月份會自動落在當月最後一天。",
+      "修復多個已翻譯介面中損壞的佔位符（債務還款幣別、匯率提示、對帳與手續費標籤、目標進度、帳單名稱等），先前西班牙語和中文可能顯示 {deuda.moneda} 這類原始文字；同時改進了所有語言的債務術語。"
     ],
     "ja": [
-      "ホームをすっきり整理：わかりやすい 1 つの数字（今日使える安全な金額）、短い理由、2 つの操作を中心に、「あなたのお金」「これからの予定」、主要な目標を続けて表示します。余分なチップや数式カード、説明ブロックはホームから外しました。",
-      "「あなたのお金」で 3 つの合計をひと目で確認できます：ウォレットの合計、使えるお金、取り置き（目標用に貯めた分を含む）。目標への積み立ては、使えるお金から取り置きへ移すだけで、お金が消えるわけではありません。",
-      "「今日の金額の計算方法」は、今ある現金、次の収入までの請求書（期限切れを含む）、1 日あたりの残額、これからどうなるかを順を追って説明します。サイクル全体の計算は、任意で開ける 1 つの項目にまとめました。",
-      "計算の抜けを修正：現在のサイクル内で期限後に登録した請求書も、期限切れとして作成・取り置きされ、次の収入前に計上されます。目標の予想到達日（1 か月早く表示されていた）を修正し、オンボーディングで目標額 0 の空の緊急目標が作られないようにしました。",
-      "「その他」とオンボーディングを簡素化：設定の詳細は「アプリ詳細」に折りたたみ、見出しと副題を短くし、保存ステップの重複した「続ける」ボタンを削除しました。",
-      "8 言語すべてで、ホーム・内訳・オンボーディングの主要な文言を見直し、「取り置き」「これからの予定」「使えるお金」などの表現をより自然でわかりやすくしました。"
+      "返済予測が支払日を基準になりました：支払日が 31 日で残り 1 回の負債は、2027 年 1 月 25 日ではなく 2026 年 12 月 31 日に完済予定と表示されます。「完済予定」の日付と負債ごとの完済日は自動で更新されます。",
+      "負債カードに実際の「次回の支払日」と、わかりやすく表示した「完済予定」を並べて表示するようにしました。「負債を編集」で「毎月の支払日」を変えると次回の支払日がプレビューされます（例：31 日なら 2026 年 12 月 31 日）。",
+      "「負債を編集」の項目を明確化：「返済期間（月）」は任意で、固定期間ローンの返済額を試算するためだけのもので、支払日ではありません。29〜31 日は短い月では自動的に月末になります。",
+      "翻訳された画面の壊れたプレースホルダー（負債の支払通貨、為替レートの案内、照合・手数料ラベル、目標の進捗、請求書名など）を修正し、スペイン語や中国語で {deuda.moneda} のような生の文字列が表示されることがなくなりました。全言語の負債用語も改善しました。"
     ]
   },
   "apks": [
     {
       "abi": "arm64-v8a",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.0/solvent-1.3.0-arm64-v8a.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.1/solvent-1.3.1-arm64-v8a.apk",
       "mirrors": [],
-      "size": 7817823,
-      "sha256": "27c08f5e1e4266a99409db2721f60d292a1eb2a1a4906f071d04b1cc292a3be9",
+      "size": 7819715,
+      "sha256": "49c4b664fbebbfab747812875a704da2cd1d6699fa6b00cc6ce4f3ee5572cefb",
       "minSdk": 26
     },
     {
       "abi": "universal",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.0/solvent-1.3.0-universal.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.1/solvent-1.3.1-universal.apk",
       "mirrors": [],
-      "size": 7817823,
-      "sha256": "27c08f5e1e4266a99409db2721f60d292a1eb2a1a4906f071d04b1cc292a3be9",
+      "size": 7819715,
+      "sha256": "49c4b664fbebbfab747812875a704da2cd1d6699fa6b00cc6ce4f3ee5572cefb",
       "minSdk": 26
     }
   ]
