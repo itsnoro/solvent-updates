@@ -1,76 +1,92 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionName": "1.2.1",
-  "versionCode": 1020100,
-  "publishedAt": "2026-12-25T13:01:38Z",
+  "versionName": "1.3.0",
+  "versionCode": 1030000,
+  "publishedAt": "2026-12-25T15:10:14Z",
   "minSdk": 26,
   "priority": "normal",
   "releaseNotes": {
     "en": [
-      "Fixed on-device AI model downloads: the Android downloader now accepts the model size correctly and resumes interrupted downloads; download errors appear in your language.",
-      "Closed the remaining translation gaps: onboarding, plan editors, counts, dates, alerts, currency names and status labels now follow the selected language everywhere, with improved Arabic, Chinese and Japanese wording for core money terms.",
-      "The Android app now checks for updates quietly every time it opens and shows an Update button only when a new version is available; tapping it opens the update card ready to download and install.",
-      "Fixed several polish issues: goal contribution currency display, simulated subscription savings, raw status labels and calendar rollover text."
+      "A calmer Home: one clear number (Safe to spend today), a short reason, and two actions, followed by Your money, Coming up and your main goal. Extra chips, formula cards and instruction blocks were removed from Home.",
+      "Your money now shows three totals at a glance: total in wallets, available to spend, and set aside, including money saved in goal envelopes. A goal contribution moves money from available to set aside; it does not disappear.",
+      "\"How today's amount is calculated\" explains the number in plain steps: cash you have now, bills due before your next income (including overdue ones), what is left per day, and what happens next. The full cycle math is still there under one optional toggle.",
+      "Fixed a calculation gap: bills entered after their due date within the current cycle are now generated and reserved as overdue, so they are counted before your next income. Fixed the goal projected finish date (shown one month early) and stopped onboarding from creating an empty emergency goal with a zero target.",
+      "Simplified More and onboarding: setup details are collapsed under App details, headings and subtitles are shorter, and the duplicate Continue button on the storage step is gone.",
+      "Polished key Home, breakdown and onboarding wording in all eight languages, including clearer terms for set aside, coming up and available money."
     ],
     "fr": [
-      "Téléchargements des modèles d'IA sur l'appareil corrigés : le téléchargeur Android accepte désormais correctement la taille du modèle et reprend les téléchargements interrompus ; les erreurs de téléchargement s'affichent dans votre langue.",
-      "Les lacunes de traduction restantes sont comblées : onboarding, éditeurs du plan, compteurs, dates, alertes, noms de devises et libellés de statut suivent désormais la langue choisie partout, avec une meilleure formulation en arabe, chinois et japonais pour les termes financiers essentiels.",
-      "L'application Android vérifie désormais discrètement les mises à jour à chaque ouverture et n'affiche un bouton Mettre à jour que lorsqu'une nouvelle version est disponible ; un appui ouvre la fiche de mise à jour prête à télécharger et installer.",
-      "Corrections de finition : affichage de la devise des contributions aux objectifs, économies simulées des abonnements, libellés de statut bruts et texte de report de cycle."
+      "Un accueil plus apaisé : un chiffre clair (Dépense sûre aujourd'hui), une raison courte et deux actions, puis Votre argent, À venir et votre objectif principal. Les puces, cartes de formules et blocs d'instructions en trop ont été retirés de l'accueil.",
+      "Votre argent affiche désormais trois totaux d'un coup d'œil : total des portefeuilles, argent disponible et mis de côté, y compris l'épargne des enveloppes d'objectifs. Un versement à un objectif fait passer l'argent du disponible au mis de côté ; il ne disparaît pas.",
+      "« Comment est calculé le montant d'aujourd'hui » explique le chiffre en étapes simples : l'argent que vous avez maintenant, les factures à payer avant votre prochain revenu (y compris celles en retard), ce qui reste par jour et la suite. Le calcul complet du cycle reste disponible sous un seul volet facultatif.",
+      "Correction d'un oubli de calcul : les factures saisies après leur échéance dans le cycle en cours sont désormais créées et réservées comme en retard, donc comptées avant votre prochain revenu. Correction de la date de fin prévue des objectifs (affichée un mois trop tôt) et l'onboarding ne crée plus d'objectif d'urgence vide à cible nulle.",
+      "Plus et l'onboarding simplifiés : les détails de configuration sont repliés sous Détails de l'application, les titres et sous-titres sont plus courts, et le bouton Continuer en double de l'étape de stockage a été supprimé.",
+      "Reformulation des principaux textes de l'accueil, du détail et de l'onboarding dans les huit langues, avec des termes plus clairs pour le montant mis de côté, les échéances à venir et l'argent disponible."
     ],
     "es": [
-      "Descargas de modelos de IA en el dispositivo corregidas: el descargador de Android ahora acepta correctamente el tamaño del modelo y reanuda las descargas interrumpidas; los errores de descarga aparecen en tu idioma.",
-      "Cerrados los huecos de traducción restantes: onboarding, editores del plan, contadores, fechas, alertas, nombres de monedas y etiquetas de estado siguen ahora el idioma elegido en todas partes, con mejor redacción en árabe, chino y japonés para los términos financieros clave.",
-      "La app de Android ahora comprueba las actualizaciones en silencio cada vez que se abre y muestra un botón Actualizar solo cuando hay una versión nueva; al pulsarlo se abre la tarjeta de actualización lista para descargar e instalar.",
-      "Correcciones de acabado: moneda de las aportaciones a metas, ahorro simulado de suscripciones, etiquetas de estado sin traducir y texto de arrastre del ciclo."
+      "Un inicio más tranquilo: una cifra clara (Seguro para gastar hoy), un motivo breve y dos acciones, seguidos de Su dinero, Próximamente y su meta principal. Se quitaron chips, tarjetas de fórmulas y bloques de instrucciones que sobraban.",
+      "Su dinero muestra ahora tres totales de un vistazo: total en billeteras, disponible para gastar y apartado, incluido lo ahorrado en sobres de metas. Aportar a una meta pasa el dinero de disponible a apartado; no desaparece.",
+      "«Cómo se calcula el monto de hoy» explica la cifra en pasos sencillos: efectivo que tiene ahora, facturas que vencen antes de su próximo ingreso (incluidas las atrasadas), lo que queda por día y lo que sigue. El cálculo completo del ciclo sigue disponible en un solo desplegable opcional.",
+      "Corregido un hueco de cálculo: las facturas ingresadas después de su vencimiento dentro del ciclo actual ahora se crean y reservan como atrasadas, por lo que se cuentan antes de su próximo ingreso. Corregida la fecha de finalización prevista de las metas (se mostraba un mes antes) y el onboarding ya no crea una meta de emergencia vacía con objetivo cero.",
+      "Más y el onboarding más simples: los detalles de configuración están plegados en Detalles de la aplicación, los títulos y subtítulos son más cortos y se eliminó el botón Continuar duplicado del paso de almacenamiento.",
+      "Textos principales del inicio, el desglose y el onboarding revisados en los ocho idiomas, con términos más claros para apartado, próximamente y dinero disponible."
     ],
     "ar": [
-      "إصلاح تنزيل نماذج الذكاء الاصطناعي على الجهاز: أصبح مُنزِّل Android يقبل حجم النموذج بشكل صحيح ويستأنف التنزيلات المتوقفة، وتظهر أخطاء التنزيل بلغتك.",
-      "إغلاق ثغرات الترجمة المتبقية: الإعداد الأولي ومحررات الخطة والأعداد والتواريخ والتنبيهات وأسماء العملات وتسميات الحالات تتبع الآن اللغة المختارة في كل مكان، مع تحسين الصياغة العربية والصينية واليابانية للمصطلحات المالية الأساسية.",
-      "يطبق Android الآن فحص التحديثات بهدوء في كل مرة يُفتح فيها، ولا يعرض زر «تحديث» إلا عند توفر إصدار جديد؛ والضغط عليه يفتح بطاقة التحديث جاهزة للتنزيل والتثبيت.",
-      "إصلاحات تحسينية: عرض عملة المساهمات في الأهداف، والوفورات المحاكاة للاشتراكات، وتسميات الحالة الخام، ونص ترحيل الدورة."
+      "واجهة رئيسية أهدأ: رقم واحد واضح (الآمن للإنفاق اليوم)، وسبب مختصر، وزران رئيسيان، ثم «أموالك» و«القادم قريبًا» وهدفك الرئيسي. أُزيلت الشرائح وبطاقات الصيغ وكتل التعليمات الزائدة من الرئيسية.",
+      "يعرض «أموالك» الآن ثلاثة إجماليات بنظرة واحدة: الإجمالي في المحافظ، والمتاح للإنفاق، والمجنّب للمدخرات، بما يشمل المال المدخر في مظاريف الأهداف. نقل المساهمة إلى الهدف ينقل المال من المتاح إلى المجنّب؛ ولا يختفي.",
+      "تشرح نافذة «كيف يُحتسب مبلغ اليوم» الرقم بخطوات مبسطة: النقد الذي لديك الآن، والفواتير المستحقة قبل دخلك القادم (بما فيها المتأخرة)، والمتبقي يوميًا، وما سيحدث بعد ذلك. ويبقى حساب الدورة الكامل متاحًا خلف زر عرض اختياري واحد.",
+      "إصلاح ثغرة حسابية: الفواتير التي تُدخل بعد تاريخ استحقاقها ضمن الدورة الحالية تُنشأ الآن وتُحجز كمتأخرة، فتُحتسب قبل دخلك القادم. وصُحّح تاريخ الإنجاز المتوقع للأهداف (كان يظهر قبل موعده بشهر)، ولم يعد الإعداد الأولي ينشئ هدف طوارئ فارغًا بقيمة صفر.",
+      "تبسيط شاشة «المزيد» والإعداد الأولي: تفاصيل الإعداد مطوية تحت «تفاصيل التطبيق»، والعناوين والعناوين الفرعية أقصر، وأُزيل زر «متابعة» المكرر في خطوة التخزين.",
+      "تحسين صياغة النصوص الأساسية في الرئيسية والتفصيل والإعداد الأولي بجميع اللغات الثماني، بمصطلحات أوضح للمبلغ المجنّب والقادم قريبًا والمال المتاح."
     ],
     "de": [
-      "Downloads von KI-Modellen auf dem Gerät behoben: Der Android-Downloader akzeptiert die Modellgröße jetzt korrekt und setzt unterbrochene Downloads fort; Downloadfehler erscheinen in Ihrer Sprache.",
-      "Die letzten Übersetzungslücken sind geschlossen: Onboarding, Plan-Editoren, Zähler, Daten, Hinweise, Währungsnamen und Statusbezeichnungen folgen jetzt überall der gewählten Sprache, mit verbesserten arabischen, chinesischen und japanischen Formulierungen für zentrale Finanzbegriffe.",
-      "Die Android-App prüft jetzt bei jedem Öffnen still auf Updates und zeigt nur dann eine Schaltfläche „Aktualisieren“, wenn eine neue Version verfügbar ist; ein Tippen öffnet die Update-Karte zum Herunterladen und Installieren.",
-      "Feinschliff-Korrekturen: Währungsanzeige von Zielbeiträgen, simulierte Abo-Ersparnisse, unübersetzte Statusbezeichnungen und Text zum Zyklusübertrag."
+      "Ruhigerer Start: eine klare Zahl (Heute sicher verfügbar), ein kurzer Grund und zwei Aktionen, danach Ihr Geld, Demnächst und Ihr Hauptziel. Überflüssige Chips, Formelkarten und Anleitungsblöcke wurden vom Startbildschirm entfernt.",
+      "Unter Ihr Geld sehen Sie jetzt drei Summen auf einen Blick: Gesamt in den Geldbörsen, verfügbar zum Ausgeben und zurückgelegt, einschließlich des für Ziele gesparten Geldes. Ein Zielbeitrag verschiebt Geld von „verfügbar“ nach „zurückgelegt“; es verschwindet nicht.",
+      "„So wird der heutige Betrag berechnet“ erklärt die Zahl in einfachen Schritten: Bargeld, das Sie jetzt haben, Rechnungen vor Ihrem nächsten Einkommen (auch überfällige), was pro Tag übrig bleibt und wie es weitergeht. Die vollständige Zyklusrechnung bleibt hinter einem optionalen Aufklapper verfügbar.",
+      "Berechnungslücke behoben: Rechnungen, die innerhalb des laufenden Zyklus nach ihrem Fälligkeitsdatum eingegeben werden, werden jetzt als überfällig angelegt und zurückgelegt und damit vor Ihrem nächsten Einkommen gezählt. Das voraussichtliche Zieldatum von Zielen wurde korrigiert (es wurde einen Monat zu früh angezeigt), und das Onboarding legt kein leeres Notfallziel mit Zielwert null mehr an.",
+      "Mehr und das Onboarding sind einfacher: Einrichtungsdetails liegen zusammengeklappt unter App-Details, Überschriften und Untertitel sind kürzer, und die doppelte Schaltfläche „Weiter“ im Speicherschritt wurde entfernt.",
+      "Wichtigste Texte auf Start, in der Aufschlüsselung und im Onboarding in allen acht Sprachen überarbeitet, mit klareren Begriffen für Zurückgelegtes, Demnächst und verfügbares Geld."
     ],
     "zh-Hans": [
-      "修复设备端 AI 模型下载：Android 下载器现在能正确接收模型大小并断点续传；下载错误会以您的语言显示。",
-      "补齐剩余翻译缺口：引导流程、计划编辑器、计数、日期、提醒、货币名称和状态标签现在处处跟随所选语言，并改进了阿拉伯语、中文和日语的核心财务术语表述。",
-      "Android 应用现在每次打开时都会在后台静默检查更新，仅当有新版本时显示“更新”按钮；点按即可打开更新卡片并下载安装。",
-      "修复多处细节问题：目标供款的货币显示、模拟订阅节省额、未翻译的状态标签以及周期结转文案。"
+      "更清爽的首页：一个清晰的数字（今日可安心花费）、一句简短原因和两个主要操作，下面依次是「您的钱」「即将到来」和主要目标。首页移除了多余的快捷标签、公式卡片和说明块。",
+      "「您的钱」现在一眼显示三项合计：钱包总额、可自由支配和已预留（包括目标信封里存下的钱）。向目标存入只是把钱从可支配转为已预留，并不会消失。",
+      "「今天的金额是如何计算的」用简单步骤说明：手头现金、下次收入到账前到期的账单（包括已逾期的）、每天剩下多少，以及接下来会发生什么。完整周期计算仍收在一个可展开的选项里。",
+      "修复计算遗漏：在当前周期内、过了到期日才录入的账单，现在会生成并按逾期预留，因此在下次收入前也会计入。修正目标预计完成日期（此前显示早了一个月），并避免引导流程创建一个目标为零的空应急目标。",
+      "简化「更多」和引导流程：设置详情收进「应用详情」，标题和副标题更短，并移除了存储步骤中重复的「继续」按钮。",
+      "润色了八种语言中首页、明细和引导流程的关键文案，让「已预留」「即将到来」「可用现金」等说法更自然清楚。"
     ],
     "zh-Hant": [
-      "修復裝置端 AI 模型下載：Android 下載器現在能正確接收模型大小並支援中斷續傳；下載錯誤會以您的語言顯示。",
-      "補齊剩餘翻譯缺口：引導流程、計畫編輯器、計數、日期、提醒、貨幣名稱與狀態標籤現在處處跟隨所選語言，並改進了阿拉伯語、中文與日語的核心財務術語表述。",
-      "Android 應用程式現在每次開啟時都會在背景下靜默檢查更新，僅在有新版本時顯示「更新」按鈕；點按即可開啟更新卡片並下載安裝。",
-      "修復多處細節問題：目標供款的貨幣顯示、模擬訂閱節省金額、未翻譯的狀態標籤以及週期結轉文案。"
+      "更清爽的首頁：一個清楚的數字（今日可安心花費）、一句簡短原因和兩個主要操作，下面依序是「您的錢」「即將到來」和主要目標。首頁移除了多餘的快捷標籤、公式卡片和說明區塊。",
+      "「您的錢」現在一眼顯示三項合計：錢包總額、可自由支配和已預留（包括目標信封裡存下的錢）。向目標存入只是把錢從可支配轉為已預留，並不會消失。",
+      "「今天的金額是如何計算的」用簡單步驟說明：手頭現金、下次收入到帳前到期的帳單（包括已逾期的）、每天剩下多少，以及接下來會發生什麼。完整週期計算仍收在一個可展開的選項裡。",
+      "修復計算遺漏：在目前週期內、過了到期日才輸入的帳單，現在會建立並按逾期預留，因此在下次收入前也會計入。修正目標預計完成日期（先前顯示早了一個月），並避免引導流程建立一個目標為零的空緊急目標。",
+      "簡化「更多」和引導流程：設定詳情收進「應用詳情」，標題和副標題更短，並移除了儲存步驟中重複的「繼續」按鈕。",
+      "潤飾了八種語言中首頁、明細和引導流程的關鍵文案，讓「已預留」「即將到來」「可用現金」等說法更自然清楚。"
     ],
     "ja": [
-      "オンデバイス AI モデルのダウンロードを修正：Android のダウンローダーがモデルサイズを正しく受け取り、中断したダウンロードを再開できるようになりました。ダウンロードエラーは選択した言語で表示されます。",
-      "残っていた翻訳の抜けを解消：オンボーディング、プラン編集、件数、日付、通知、通貨名、ステータス表示がすべて選択した言語に従うようになり、アラビア語・中国語・日本語の主要な家計用語の表現も改善しました。",
-      "Android アプリは起動のたびにバックグラウンドで静かに更新を確認し、新しいバージョンがあるときだけ「更新」ボタンを表示します。タップすると更新カードが開き、ダウンロードとインストールに進めます。",
-      "細かな不具合を修正：目標への拠出の通貨表示、サブスクリプション解約シミュレーションの節約額、未翻訳のステータス表示、サイクル繰り越しの文言。"
+      "ホームをすっきり整理：わかりやすい 1 つの数字（今日使える安全な金額）、短い理由、2 つの操作を中心に、「あなたのお金」「これからの予定」、主要な目標を続けて表示します。余分なチップや数式カード、説明ブロックはホームから外しました。",
+      "「あなたのお金」で 3 つの合計をひと目で確認できます：ウォレットの合計、使えるお金、取り置き（目標用に貯めた分を含む）。目標への積み立ては、使えるお金から取り置きへ移すだけで、お金が消えるわけではありません。",
+      "「今日の金額の計算方法」は、今ある現金、次の収入までの請求書（期限切れを含む）、1 日あたりの残額、これからどうなるかを順を追って説明します。サイクル全体の計算は、任意で開ける 1 つの項目にまとめました。",
+      "計算の抜けを修正：現在のサイクル内で期限後に登録した請求書も、期限切れとして作成・取り置きされ、次の収入前に計上されます。目標の予想到達日（1 か月早く表示されていた）を修正し、オンボーディングで目標額 0 の空の緊急目標が作られないようにしました。",
+      "「その他」とオンボーディングを簡素化：設定の詳細は「アプリ詳細」に折りたたみ、見出しと副題を短くし、保存ステップの重複した「続ける」ボタンを削除しました。",
+      "8 言語すべてで、ホーム・内訳・オンボーディングの主要な文言を見直し、「取り置き」「これからの予定」「使えるお金」などの表現をより自然でわかりやすくしました。"
     ]
   },
   "apks": [
     {
       "abi": "arm64-v8a",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.2.1/solvent-1.2.1-arm64-v8a.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.0/solvent-1.3.0-arm64-v8a.apk",
       "mirrors": [],
-      "size": 7810819,
-      "sha256": "c77bde9a42bea28bed59f1fc81e1549da501ce9e24ccec35d808f54cc85953ee",
+      "size": 7817823,
+      "sha256": "27c08f5e1e4266a99409db2721f60d292a1eb2a1a4906f071d04b1cc292a3be9",
       "minSdk": 26
     },
     {
       "abi": "universal",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.2.1/solvent-1.2.1-universal.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.3.0/solvent-1.3.0-universal.apk",
       "mirrors": [],
-      "size": 7810819,
-      "sha256": "c77bde9a42bea28bed59f1fc81e1549da501ce9e24ccec35d808f54cc85953ee",
+      "size": 7817823,
+      "sha256": "27c08f5e1e4266a99409db2721f60d292a1eb2a1a4906f071d04b1cc292a3be9",
       "minSdk": 26
     }
   ]
