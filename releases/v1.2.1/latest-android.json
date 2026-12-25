@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "versionName": "1.2.1",
+  "versionCode": 1020100,
+  "publishedAt": "2026-12-25T12:46:07Z",
+  "minSdk": 26,
+  "priority": "normal",
+  "releaseNotes": {
+    "en": [
+      "Fixed on-device AI model downloads: the Android downloader now accepts the model size correctly and resumes interrupted downloads; download errors appear in your language.",
+      "Closed the remaining translation gaps: onboarding, plan editors, counts, dates, alerts, currency names and status labels now follow the selected language everywhere, with improved Arabic, Chinese and Japanese wording for core money terms.",
+      "The Android app now checks for updates quietly every time it opens and shows an Update button only when a new version is available; tapping it opens the update card ready to download and install.",
+      "Fixed several polish issues: goal contribution currency display, simulated subscription savings, raw status labels and calendar rollover text."
+    ],
+    "fr": [
+      "Téléchargements des modèles d'IA sur l'appareil corrigés : le téléchargeur Android accepte désormais correctement la taille du modèle et reprend les téléchargements interrompus ; les erreurs de téléchargement s'affichent dans votre langue.",
+      "Les lacunes de traduction restantes sont comblées : onboarding, éditeurs du plan, compteurs, dates, alertes, noms de devises et libellés de statut suivent désormais la langue choisie partout, avec une meilleure formulation en arabe, chinois et japonais pour les termes financiers essentiels.",
+      "L'application Android vérifie désormais discrètement les mises à jour à chaque ouverture et n'affiche un bouton Mettre à jour que lorsqu'une nouvelle version est disponible ; un appui ouvre la fiche de mise à jour prête à télécharger et installer.",
+      "Corrections de finition : affichage de la devise des contributions aux objectifs, économies simulées des abonnements, libellés de statut bruts et texte de report de cycle."
+    ],
+    "es": [
+      "Descargas de modelos de IA en el dispositivo corregidas: el descargador de Android ahora acepta correctamente el tamaño del modelo y reanuda las descargas interrumpidas; los errores de descarga aparecen en tu idioma.",
+      "Cerrados los huecos de traducción restantes: onboarding, editores del plan, contadores, fechas, alertas, nombres de monedas y etiquetas de estado siguen ahora el idioma elegido en todas partes, con mejor redacción en árabe, chino y japonés para los términos financieros clave.",
+      "La app de Android ahora comprueba las actualizaciones en silencio cada vez que se abre y muestra un botón Actualizar solo cuando hay una versión nueva; al pulsarlo se abre la tarjeta de actualización lista para descargar e instalar.",
+      "Correcciones de acabado: moneda de las aportaciones a metas, ahorro simulado de suscripciones, etiquetas de estado sin traducir y texto de arrastre del ciclo."
+    ],
+    "ar": [
+      "إصلاح تنزيل نماذج الذكاء الاصطناعي على الجهاز: أصبح مُنزِّل Android يقبل حجم النموذج بشكل صحيح ويستأنف التنزيلات المتوقفة، وتظهر أخطاء التنزيل بلغتك.",
+      "إغلاق ثغرات الترجمة المتبقية: الإعداد الأولي ومحررات الخطة والأعداد والتواريخ والتنبيهات وأسماء العملات وتسميات الحالات تتبع الآن اللغة المختارة في كل مكان، مع تحسين الصياغة العربية والصينية واليابانية للمصطلحات المالية الأساسية.",
+      "يطبق Android الآن فحص التحديثات بهدوء في كل مرة يُفتح فيها، ولا يعرض زر «تحديث» إلا عند توفر إصدار جديد؛ والضغط عليه يفتح بطاقة التحديث جاهزة للتنزيل والتثبيت.",
+      "إصلاحات تحسينية: عرض عملة المساهمات في الأهداف، والوفورات المحاكاة للاشتراكات، وتسميات الحالة الخام، ونص ترحيل الدورة."
+    ],
+    "de": [
+      "Downloads von KI-Modellen auf dem Gerät behoben: Der Android-Downloader akzeptiert die Modellgröße jetzt korrekt und setzt unterbrochene Downloads fort; Downloadfehler erscheinen in Ihrer Sprache.",
+      "Die letzten Übersetzungslücken sind geschlossen: Onboarding, Plan-Editoren, Zähler, Daten, Hinweise, Währungsnamen und Statusbezeichnungen folgen jetzt überall der gewählten Sprache, mit verbesserten arabischen, chinesischen und japanischen Formulierungen für zentrale Finanzbegriffe.",
+      "Die Android-App prüft jetzt bei jedem Öffnen still auf Updates und zeigt nur dann eine Schaltfläche „Aktualisieren“, wenn eine neue Version verfügbar ist; ein Tippen öffnet die Update-Karte zum Herunterladen und Installieren.",
+      "Feinschliff-Korrekturen: Währungsanzeige von Zielbeiträgen, simulierte Abo-Ersparnisse, unübersetzte Statusbezeichnungen und Text zum Zyklusübertrag."
+    ],
+    "zh-Hans": [
+      "修复设备端 AI 模型下载：Android 下载器现在能正确接收模型大小并断点续传；下载错误会以您的语言显示。",
+      "补齐剩余翻译缺口：引导流程、计划编辑器、计数、日期、提醒、货币名称和状态标签现在处处跟随所选语言，并改进了阿拉伯语、中文和日语的核心财务术语表述。",
+      "Android 应用现在每次打开时都会在后台静默检查更新，仅当有新版本时显示“更新”按钮；点按即可打开更新卡片并下载安装。",
+      "修复多处细节问题：目标供款的货币显示、模拟订阅节省额、未翻译的状态标签以及周期结转文案。"
+    ],
+    "zh-Hant": [
+      "修復裝置端 AI 模型下載：Android 下載器現在能正確接收模型大小並支援中斷續傳；下載錯誤會以您的語言顯示。",
+      "補齊剩餘翻譯缺口：引導流程、計畫編輯器、計數、日期、提醒、貨幣名稱與狀態標籤現在處處跟隨所選語言，並改進了阿拉伯語、中文與日語的核心財務術語表述。",
+      "Android 應用程式現在每次開啟時都會在背景下靜默檢查更新，僅在有新版本時顯示「更新」按鈕；點按即可開啟更新卡片並下載安裝。",
+      "修復多處細節問題：目標供款的貨幣顯示、模擬訂閱節省金額、未翻譯的狀態標籤以及週期結轉文案。"
+    ],
+    "ja": [
+      "オンデバイス AI モデルのダウンロードを修正：Android のダウンローダーがモデルサイズを正しく受け取り、中断したダウンロードを再開できるようになりました。ダウンロードエラーは選択した言語で表示されます。",
+      "残っていた翻訳の抜けを解消：オンボーディング、プラン編集、件数、日付、通知、通貨名、ステータス表示がすべて選択した言語に従うようになり、アラビア語・中国語・日本語の主要な家計用語の表現も改善しました。",
+      "Android アプリは起動のたびにバックグラウンドで静かに更新を確認し、新しいバージョンがあるときだけ「更新」ボタンを表示します。タップすると更新カードが開き、ダウンロードとインストールに進めます。",
+      "細かな不具合を修正：目標への拠出の通貨表示、サブスクリプション解約シミュレーションの節約額、未翻訳のステータス表示、サイクル繰り越しの文言。"
+    ]
+  },
+  "apks": [
+    {
+      "abi": "arm64-v8a",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.2.1/solvent-1.2.1-arm64-v8a.apk",
+      "mirrors": [],
+      "size": 7810735,
+      "sha256": "67b8619fc3f5be33ffca7fd32fc1359ee3aa3049583af8e5587b2e26fdf509b2",
+      "minSdk": 26
+    },
+    {
+      "abi": "universal",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.2.1/solvent-1.2.1-universal.apk",
+      "mirrors": [],
+      "size": 7810735,
+      "sha256": "67b8619fc3f5be33ffca7fd32fc1359ee3aa3049583af8e5587b2e26fdf509b2",
+      "minSdk": 26
+    }
+  ]
+}

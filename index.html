@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1ea">
+<title>Solvent 1.2.1 — update for Android</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f1ea; color: #111614; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+.wrap { max-width: 600px; margin: 0 auto; padding: 24px 18px 48px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; margin-bottom: 26px; }
+.mark { width: 22px; height: 22px; border-radius: 6px; background: #111614; position: relative; overflow: hidden; }
+.mark::after { content: ""; position: absolute; right: 0; bottom: 0; width: 10px; height: 10px; background: #f4f1ea; }
+h1 { font-size: 2rem; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 8px; }
+.sub { color: #5c6862; margin: 0 0 22px; }
+.card { background: #fffdf8; border: 1px solid #dcd7cb; border-radius: 18px; padding: 18px; margin-bottom: 14px; }
+.eyebrow { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #5c6862; font-weight: 700; margin-bottom: 8px; }
+.btn { display: block; text-align: center; background: #0b6b4f; color: #fff; text-decoration: none; font-weight: 650; font-size: 1.02rem; padding: 15px 16px; border-radius: 14px; }
+.btn.secondary { background: #fffdf8; color: #111614; border: 1px solid #c9c2b3; font-weight: 600; font-size: 0.92rem; padding: 12px 14px; margin-top: 10px; }
+.meta { font-size: 0.82rem; color: #5c6862; margin-top: 10px; }
+ol { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code { display: inline-block; background: #f0ece2; border: 1px solid #dcd7cb; border-radius: 7px; padding: 3px 7px; font-size: 0.82rem; word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.small { font-size: 0.82rem; color: #5c6862; }
+.warn { background: #f8e8cc; border-color: rgba(138, 82, 0, 0.25); color: #5c3a00; }
+.copy { display: inline-block; margin-left: 8px; background: none; border: 0; color: #0b6b4f; font-weight: 650; font-size: 0.85rem; cursor: pointer; padding: 4px; }
+a { color: #0b6b4f; }
+.good { background: #dcefe6; border-color: rgba(11, 107, 79, 0.25); }
+ul.clean { margin: 8px 0 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="mark"></span> Solvent</div>
+  <h1>Solvent 1.2.1 for Android</h1>
+  <p class="sub">Every screen in eight languages, on-device AI, fingerprint unlock, a money checkup and a guide that explains the whole system.</p>
+
+  <div class="card">
+    <div class="eyebrow">Step 1 — Install this update</div>
+    <a class="btn" href="solvent-1.2.1-arm64-v8a.apk" download>Download and install APK (7.4 MB)</a>
+    <a class="btn secondary" href="solvent-1.2.1-universal.apk" download>Universal APK (same app, fallback)</a>
+    <p class="meta">Signed with the same release key as earlier versions, so it installs over your current Solvent and keeps your data. If Android asks, allow “Install unknown apps” for your browser or Files app, then open the downloaded file and confirm the update.</p>
+    <p class="meta">SHA-256: <code>67b8619fc3f5be33ffca7fd32fc1359ee3aa3049583af8e5587b2e26fdf509b2</code></p>
+  </div>
+
+  <div class="card good">
+    <div class="eyebrow">Step 2 — Automatic updates from now on</div>
+    <ol>
+      <li>Install version 1.2.1 once. From then on, Solvent quietly checks this signed update channel every time it opens.</li>
+      <li>If a newer version exists, an <strong>Update</strong> button appears at the top of the app. Tap it to review, download and install. If there is no update, nothing is shown.</li>
+      <li>You can also check manually in <strong>More → Settings → Updates &amp; about</strong>. The manifest address below is built in and can be replaced there if you ever self-host updates.</li>
+    </ol>
+    <p><code id="manifest-url">https://raw.githubusercontent.com/itsnoro/solvent-updates/main/latest-android.json</code><button class="copy" type="button" onclick="navigator.clipboard && navigator.clipboard.writeText(document.getElementById('manifest-url').textContent)">Copy</button></p>
+    <p class="meta">Solvent downloads updates with a progress bar, verifies the signed manifest, the SHA-256 digest and the app signer, then opens Android’s installer for you to confirm. The downloaded APK is deleted automatically after installing.</p>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">What is new in 1.2.1</div>
+    <ul class="clean">
+      <li>Fixed on-device AI model downloads: the Android downloader now accepts the model size correctly and resumes interrupted downloads; download errors appear in your language.</li><li>Closed the remaining translation gaps: onboarding, plan editors, counts, dates, alerts, currency names and status labels now follow the selected language everywhere, with improved Arabic, Chinese and Japanese wording for core money terms.</li><li>The Android app now checks for updates quietly every time it opens and shows an Update button only when a new version is available; tapping it opens the update card ready to download and install.</li><li>Fixed several polish issues: goal contribution currency display, simulated subscription savings, raw status labels and calendar rollover text.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">After installing — try this</div>
+    <ul class="clean">
+      <li><strong>Language:</strong> Settings → Language &amp; appearance → pick any of the eight languages. The whole app switches instantly and Arabic uses a full right-to-left layout.</li>
+      <li><strong>On-device AI:</strong> Settings → AI Coach → run the phone fit test, then download the recommended model over Wi-Fi. Keep Solvent open while it loads, then tap “Ask a test question”.</li>
+      <li><strong>Fingerprint:</strong> Settings → Security &amp; privacy → turn on Unlock with fingerprint. Confirm once, then reopen the app to test it.</li>
+      <li><strong>Understand your money:</strong> More → Understand your money, and More → Money guide.</li>
+    </ul>
+  </div>
+
+  <p class="small">Manifest files: <a href="latest-android.json">latest-android.json</a> · <a href="latest-android.json.sig">latest-android.json.sig</a> · <a href="SHA256SUMS">SHA256SUMS</a></p>
+  <p class="small">Published from the Solvent update channel. The APKs are also attached to the matching release, and the manifest is signed with the key pinned inside the app.</p>
+</div>
+</body>
+</html>
