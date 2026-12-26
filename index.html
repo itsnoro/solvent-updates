@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f4f1ea">
-<title>Solvent 1.4.0 — update for Android</title>
+<title>Solvent 1.5.0 — update for Android</title>
 <style>
 :root { color-scheme: light; }
 * { box-sizing: border-box; }
@@ -34,21 +34,21 @@ ul.clean { margin: 8px 0 0; padding-left: 20px; }
 <body>
 <div class="wrap">
   <div class="brand"><span class="mark"></span> Solvent</div>
-  <h1>Solvent 1.4.0 for Android</h1>
+  <h1>Solvent 1.5.0 for Android</h1>
   <p class="sub">Every screen in eight languages, on-device AI, fingerprint unlock, a money checkup and a guide that explains the whole system.</p>
 
   <div class="card">
     <div class="eyebrow">Step 1 — Install this update</div>
-    <a class="btn" href="solvent-1.4.0-arm64-v8a.apk" download>Download and install APK (7.5 MB)</a>
-    <a class="btn secondary" href="solvent-1.4.0-universal.apk" download>Universal APK (same app, fallback)</a>
+    <a class="btn" href="solvent-1.5.0-arm64-v8a.apk" download>Download and install APK (7.5 MB)</a>
+    <a class="btn secondary" href="solvent-1.5.0-universal.apk" download>Universal APK (same app, fallback)</a>
     <p class="meta">Signed with the same release key as earlier versions, so it installs over your current Solvent and keeps your data. If Android asks, allow “Install unknown apps” for your browser or Files app, then open the downloaded file and confirm the update.</p>
-    <p class="meta">SHA-256: <code>e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb</code></p>
+    <p class="meta">SHA-256: <code>6ba52eaa466ba82b920e4be2675e20224618843d9a9791c27a00955e512f312d</code></p>
   </div>
 
   <div class="card good">
     <div class="eyebrow">Step 2 — Automatic updates from now on</div>
     <ol>
-      <li>Install version 1.4.0 once. From then on, Solvent quietly checks this signed update channel every time it opens.</li>
+      <li>Install version 1.5.0 once. From then on, Solvent quietly checks this signed update channel every time it opens.</li>
       <li>If a newer version exists, an <strong>Update</strong> button appears at the top of the app. Tap it to review, download and install. If there is no update, nothing is shown.</li>
       <li>You can also check manually in <strong>More → Settings → Updates &amp; about</strong>. The manifest address below is built in and can be replaced there if you ever self-host updates.</li>
     </ol>
@@ -57,9 +57,9 @@ ul.clean { margin: 8px 0 0; padding-left: 20px; }
   </div>
 
   <div class="card">
-    <div class="eyebrow">What is new in 1.4.0</div>
+    <div class="eyebrow">What is new in 1.5.0</div>
     <ul class="clean">
-      <li>Complete visual redesign: a cool slate and indigo palette, alabaster light theme and deep navy dark theme, elevated white cards, softer typography and spacing across every screen.</li><li>New Home overview: Today / Week / Cycle switcher, main spend or safe-to-spend figure with a compact 7-day spending chart, category breakdown with bars and percentages plus See All, Money in / Money out tiles with previous-period deltas, a goal, debt or cycle status card with status pill, Your money totals, Recent activity and Coming up.</li><li>Purchase titles: Quick Log now has a prominent Item / purchase title field alongside store, category, wallet, date, note, splits and Essential. Home and Activity rows lead with what was bought (store, category and date as context); legacy rows fall back to note, category or store without changing stored data. CSV import/export and transaction details support titles too.</li><li>Navigation: the bottom bar is now Home, Activity, a centered + button, Plan and More. The + button opens Quick add for expense, income, transfer, bill, debt/loan and goal contribution using the existing editors and contribution sheet. Simulate moved into More and remains available from Home's Can I afford? and ?tab=simulate.</li><li>Arabic and RTL polish: logical layout properties, mirrored icons, progress rings and trend icons, BiDi isolation for amounts, percentages, dates and mixed-language names (dir=auto, unicode-bidi), Arabic-friendly typography with comfortable line height and no forced uppercase, verified by Arabic and Japanese audits.</li><li>Everything else is preserved: calculations, validation, persistence, screens and features are untouched; 61 unit tests, i18n (2,259 keys x 7 locales), schema/currency, no-emoji checks and all Playwright suites pass.</li>
+      <li>Borrow money: Quick Add now includes Borrow money, and Plan > Debts has a Borrow money button. Enter who lent it, the amount, the date and the wallet that receives the money. It is saved as a Family-or-friend debt with a linked Activity entry, and the money is added to the wallet you choose. Tip: choose a savings wallet to keep borrowed money out of daily spending.</li><li>Three repayment choices: return by a date (the full amount is reserved when due), monthly payments (a fixed amount each month with a due day), or no fixed deadline (nothing is reserved automatically; pay whenever you decide from Plan > Debts). Borrowed money with no fixed deadline is marked Flexible and left out of payoff projections.</li><li>Friendly local reminders are opt-in: a Home card, the topbar bell and Settings > Notifications &amp; reminders let you turn them on. Solvent asks for system notification permission first and never sends a notification before you allow it.</li><li>Ten reminder types you control: daily allowance ready, log expenses if you have not logged any today, bills and subscriptions, debts and borrowed money, payday and expected income, cycle check-ins, goal check-ins, weekly money review, backup nudge and limit/plan alerts. Every reminder is short, friendly and localized.</li><li>Reminders inbox, test notification and local Android alarms: the bell opens recent reminders with a Send test notification button. On Android, reminders are scheduled locally on your phone and restored after reboot or app update, so they arrive even when Solvent is closed. In a browser or PWA they appear while Solvent is open or installed, after permission. Reminders follow your app language, including Arabic RTL, and update when you switch languages.</li><li>Everything else is preserved: calculations, validation, persistence, permissions, screens and features are unchanged. 70 unit tests, i18n (2,390 keys x 7 locales), schema/currency, no-emoji checks and all 9 Playwright suites pass. Native notification delivery still needs real-device validation.</li>
     </ul>
   </div>
 

@@ -1,92 +1,92 @@
 {
   "schema": 1,
   "channel": "stable",
-  "versionName": "1.4.0",
-  "versionCode": 1040000,
-  "publishedAt": "2026-12-25T18:50:40Z",
+  "versionName": "1.5.0",
+  "versionCode": 1050000,
+  "publishedAt": "2026-12-26T21:35:24Z",
   "minSdk": 26,
   "priority": "normal",
   "releaseNotes": {
     "en": [
-      "Complete visual redesign: a cool slate and indigo palette, alabaster light theme and deep navy dark theme, elevated white cards, softer typography and spacing across every screen.",
-      "New Home overview: Today / Week / Cycle switcher, main spend or safe-to-spend figure with a compact 7-day spending chart, category breakdown with bars and percentages plus See All, Money in / Money out tiles with previous-period deltas, a goal, debt or cycle status card with status pill, Your money totals, Recent activity and Coming up.",
-      "Purchase titles: Quick Log now has a prominent Item / purchase title field alongside store, category, wallet, date, note, splits and Essential. Home and Activity rows lead with what was bought (store, category and date as context); legacy rows fall back to note, category or store without changing stored data. CSV import/export and transaction details support titles too.",
-      "Navigation: the bottom bar is now Home, Activity, a centered + button, Plan and More. The + button opens Quick add for expense, income, transfer, bill, debt/loan and goal contribution using the existing editors and contribution sheet. Simulate moved into More and remains available from Home's Can I afford? and ?tab=simulate.",
-      "Arabic and RTL polish: logical layout properties, mirrored icons, progress rings and trend icons, BiDi isolation for amounts, percentages, dates and mixed-language names (dir=auto, unicode-bidi), Arabic-friendly typography with comfortable line height and no forced uppercase, verified by Arabic and Japanese audits.",
-      "Everything else is preserved: calculations, validation, persistence, screens and features are untouched; 61 unit tests, i18n (2,259 keys x 7 locales), schema/currency, no-emoji checks and all Playwright suites pass."
+      "Borrow money: Quick Add now includes Borrow money, and Plan > Debts has a Borrow money button. Enter who lent it, the amount, the date and the wallet that receives the money. It is saved as a Family-or-friend debt with a linked Activity entry, and the money is added to the wallet you choose. Tip: choose a savings wallet to keep borrowed money out of daily spending.",
+      "Three repayment choices: return by a date (the full amount is reserved when due), monthly payments (a fixed amount each month with a due day), or no fixed deadline (nothing is reserved automatically; pay whenever you decide from Plan > Debts). Borrowed money with no fixed deadline is marked Flexible and left out of payoff projections.",
+      "Friendly local reminders are opt-in: a Home card, the topbar bell and Settings > Notifications & reminders let you turn them on. Solvent asks for system notification permission first and never sends a notification before you allow it.",
+      "Ten reminder types you control: daily allowance ready, log expenses if you have not logged any today, bills and subscriptions, debts and borrowed money, payday and expected income, cycle check-ins, goal check-ins, weekly money review, backup nudge and limit/plan alerts. Every reminder is short, friendly and localized.",
+      "Reminders inbox, test notification and local Android alarms: the bell opens recent reminders with a Send test notification button. On Android, reminders are scheduled locally on your phone and restored after reboot or app update, so they arrive even when Solvent is closed. In a browser or PWA they appear while Solvent is open or installed, after permission. Reminders follow your app language, including Arabic RTL, and update when you switch languages.",
+      "Everything else is preserved: calculations, validation, persistence, permissions, screens and features are unchanged. 70 unit tests, i18n (2,390 keys x 7 locales), schema/currency, no-emoji checks and all 9 Playwright suites pass. Native notification delivery still needs real-device validation."
     ],
     "fr": [
-      "Refonte visuelle complète : palette ardoise et indigo, thème clair albâtre et thème sombre bleu nuit profond, cartes blanches en relief, typographie et espacements plus doux sur tous les écrans.",
-      "Nouvel accueil : sélecteur Aujourd'hui / Semaine / Cycle, grand montant (dépense ou disponible aujourd'hui) avec mini-graphique des 7 derniers jours, répartition par catégorie avec barres et pourcentages + Tout voir, tuiles Encaissements / Décaissements avec évolution par rapport à la période précédente, carte de statut (objectif, dette ou cycle) avec pastille d'état, totaux Votre argent, Activité récente et À venir.",
-      "Titres d'achat : l'enregistrement rapide comporte un champ visible Article / intitulé de l'achat à côté du magasin, de la catégorie, du portefeuille, de la date, de la note, des fractionnements et du flag Essentiel. L'accueil et l'activité affichent d'abord ce qui a été acheté (magasin, catégorie, date en contexte) ; les anciennes lignes se rabattent sur la note, la catégorie ou le magasin sans modifier les données. L'import/export CSV et le détail des transactions prennent aussi en charge les titres.",
-      "Navigation : la barre du bas devient Accueil, Activité, + centré, Plan, Plus. Le bouton + ouvre Ajout rapide pour dépense, revenu, transfert, facture, dette/prêt et versement à un objectif (en ouvrant les éditeurs et la feuille de versement existants). Simuler passe dans Plus et reste accessible par « Puis-je me le permettre ? » et ?tab=simulate.",
-      "Arabe et RTL : propriétés logiques, icônes, anneaux de progression et flèches de tendance inversés, isolation BiDi des montants, pourcentages, dates et noms mixtes (dir=auto, unicode-bidi), typographie arabe avec interligne confortable et sans majuscules forcées, vérifiée par les audits arabe et japonais.",
-      "Tout le reste est conservé : calculs, validations, persistance, écrans et fonctionnalités inchangés ; 61 tests unitaires, i18n (2 259 clés x 7 langues), schéma/devises, sans emoji et toutes les suites Playwright réussissent."
+      "Emprunter de l'argent : Ajout rapide inclut désormais Emprunter de l'argent, et Plan > Dettes propose aussi un bouton Emprunter de l'argent. Indiquez qui a prêté, le montant, la date et le portefeuille qui reçoit l'argent. L'emprunt est enregistré comme une dette Famille ou ami avec une entrée liée dans Activité, et l'argent est ajouté au portefeuille choisi. Astuce : choisissez un portefeuille d'épargne pour garder l'argent emprunté hors des dépenses quotidiennes.",
+      "Trois façons de rembourser : rembourser avant une date (le montant total est réservé à l'échéance), des mensualités (un montant fixe chaque mois avec un jour d'échéance) ou sans échéance fixe (rien n'est réservé automatiquement ; payez quand vous le décidez depuis Plan > Dettes). Un emprunt sans échéance fixe est marqué Flexible et exclu des prévisions de remboursement.",
+      "Des rappels locaux et sympathiques, sur activation : une carte sur l'Accueil, la cloche dans la barre du haut et Paramètres > Notifications et rappels permettent de les activer. Solvent demande d'abord l'autorisation des notifications système et n'envoie jamais de notification avant votre accord.",
+      "Dix types de rappels que vous contrôlez : montant du jour prêt, noter les dépenses si aucune n'a été saisie aujourd'hui, factures et abonnements, dettes et argent emprunté, jour de paie et revenus attendus, points d'étape du cycle, points d'étape des objectifs, bilan financier hebdomadaire, rappel de sauvegarde et alertes de limite ou de plan. Chaque rappel est court, sympathique et traduit.",
+      "Boîte de réception des rappels, notification de test et alarmes Android locales : la cloche ouvre les rappels récents avec un bouton Envoyer une notification de test. Sur Android, les rappels sont programmés localement sur votre téléphone et restaurés après redémarrage ou mise à jour de l'application, afin d'arriver même si Solvent est fermé. Dans un navigateur ou une PWA, ils apparaissent lorsque Solvent est ouvert ou installé, après autorisation. Les rappels suivent la langue de l'application, y compris l'arabe en RTL, et se mettent à jour quand vous changez de langue.",
+      "Tout le reste est conservé : calculs, validation, persistance, autorisations, écrans et fonctionnalités restent inchangés. 70 tests unitaires, i18n (2 390 clés x 7 langues), schéma/devises, contrôles sans emoji et les 9 suites Playwright réussissent. La livraison native des notifications doit encore être validée sur un appareil réel."
     ],
     "es": [
-      "Rediseño visual completo: paleta de pizarra e índigo, tema claro alabastro y tema oscuro azul noche, tarjetas blancas elevadas, tipografía y espaciado más suaves en todas las pantallas.",
-      "Nueva pantalla de inicio: selector Hoy / Semana / Ciclo, cifra principal (gasto o disponible hoy) con minigráfico de los últimos 7 días, desglose por categoría con barras y porcentajes + Ver todo, tarjetas de Ingresos / Gastos con variación frente al periodo anterior, tarjeta de estado (meta, deuda o ciclo) con indicador, totales de Su dinero, Actividad reciente y Próximamente.",
-      "Títulos de compra: el registro rápido incluye un campo destacado Artículo / título de la compra junto a tienda, categoría, cartera, fecha, nota, divisiones y marca Esencial. Inicio y Actividad muestran primero lo comprado (tienda, categoría y fecha como contexto); los registros antiguos usan la nota, la categoría o la tienda sin modificar los datos guardados. La importación/exportación CSV y el detalle de transacciones también admiten títulos.",
-      "Navegación: la barra inferior pasa a Inicio, Actividad, + central, Plan y Más. El botón + abre Añadir rápido para gasto, ingreso, transferencia, factura, deuda/préstamo y aporte a una meta (abriendo los editores y la hoja de aportes existentes). Simular pasa a Más y sigue disponible desde «¿Puedo permitírmelo?» y ?tab=simulate.",
-      "Árabe y RTL: propiedades lógicas, iconos, anillos de progreso y flechas de tendencia invertidos, aislamiento BiDi de importes, porcentajes, fechas y nombres mixtos (dir=auto, unicode-bidi), tipografía árabe con interlineado cómodo y sin mayúsculas forzadas, verificado con auditorías en árabe y japonés.",
-      "Todo lo demás se conserva: cálculos, validaciones, persistencia, pantallas y funciones intactos; 61 pruebas unitarias, i18n (2.259 claves x 7 idiomas), esquema/monedas, sin emoji y todas las suites de Playwright pasan."
+      "Pedir dinero prestado: Añadir rápido ahora incluye Pedir dinero prestado, y Plan > Deudas tiene un botón Pedir dinero prestado. Indique quién lo prestó, el importe, la fecha y la cartera que recibe el dinero. Se guarda como una deuda de Familia o amigo con un movimiento vinculado en Actividad, y el dinero se suma a la cartera elegida. Consejo: elija una cartera de ahorros para mantener el dinero prestado fuera del gasto diario.",
+      "Tres formas de devolverlo: devolver antes de una fecha (el importe completo se reserva al vencer), pagos mensuales (una cantidad fija cada mes con un día de vencimiento) o sin fecha fija (no se reserva nada automáticamente; pague cuando decida desde Plan > Deudas). El dinero prestado sin fecha fija se marca como Flexible y queda fuera de las proyecciones de pago.",
+      "Recordatorios locales y amistosos, opcionales: una tarjeta en Inicio, la campana de la barra superior y Ajustes > Notificaciones y recordatorios permiten activarlos. Solvent pide primero el permiso de notificaciones del sistema y nunca envía una notificación antes de que usted lo permita.",
+      "Diez tipos de recordatorios que usted controla: disponible del día listo, registrar gastos si hoy no ha registrado ninguno, facturas y suscripciones, deudas y dinero prestado, día de pago e ingresos esperados, revisiones del ciclo, revisiones de metas, revisión semanal del dinero, recordatorio de copia de seguridad y alertas de límite o de plan. Cada recordatorio es breve, amistoso y está traducido.",
+      "Bandeja de recordatorios, notificación de prueba y alarmas locales de Android: la campana abre los recordatorios recientes con un botón Enviar notificación de prueba. En Android, los recordatorios se programan localmente en su teléfono y se restauran tras reiniciar o actualizar la app, por lo que llegan aunque Solvent esté cerrado. En un navegador o PWA aparecen mientras Solvent está abierto o instalado, tras dar permiso. Los recordatorios siguen el idioma de la app, incluido el árabe RTL, y se actualizan al cambiar de idioma.",
+      "Todo lo demás se conserva: cálculos, validación, persistencia, permisos, pantallas y funciones no cambian. 70 pruebas unitarias, i18n (2.390 claves x 7 idiomas), esquema/monedas, controles sin emoji y las 9 suites de Playwright pasan. La entrega nativa de notificaciones aún requiere validación en un dispositivo real."
     ],
     "ar": [
-      "إعادة تصميم بصرية كاملة: لوحة ألوان slate وأنديغو هادئة، سمة فاتحة بلون الألباستر وسمة داكنة بكحلي عميق، بطاقات بيضاء مرتفعة، وخطوط ومسافات أكثر راحة في جميع الشاشات.",
-      "واجهة رئيسية جديدة: مبدّل اليوم / الأسبوع / الدورة، ورقم رئيسي (المصروف أو الآمن للإنفاق اليوم) مع مخطط مصغّر لآخر 7 أيام، وتوزيع حسب الفئة بأشرطة ونسب مع «عرض الكل»، وبطاقتا الأموال الداخلة / الخارجة مع نسبة التغير عن الفترة السابقة، وبطاقة حالة (هدف أو دين أو دورة) مع شارة حالة، وإجماليات «أموالك»، و«النشاط الأخير»، و«القادم قريبًا».",
-      "عناوين المشتريات: يتضمن التسجيل السريع حقلًا بارزًا «السلعة / عنوان الشراء» إلى جانب المتجر والفئة والمحفظة والتاريخ والملاحظة والتقسيمات ووسم «أساسي». تعرض الرئيسية والنشاط أولًا ما تم شراؤه (المتجر والفئة والتاريخ كسياق)، وتعتمد السجلات القديمة على الملاحظة أو الفئة أو المتجر دون تعديل البيانات المخزنة. كما يدعم استيراد/تصدير CSV وتفاصيل المعاملة العناوين.",
-      "التنقل: الشريط السفلي أصبح الرئيسية، النشاط، زر + في المنتصف، الخطة، المزيد. يفتح زر + قائمة «إضافة سريعة» للمصروف والدخل والتحويل والفاتورة والدين/القرض والمساهمة في هدف (بفتح المحررات ونافذة المساهمة الحالية). انتقلت «محاكاة» إلى «المزيد» وتبقى متاحة من «هل أستطيع تحمّله؟» ومن ?tab=simulate.",
-      "العربية واتجاه RTL: خصائص منطقية، وعكس الأيقونات وحلقات التقدم وأسهم الاتجاه، وعزل BiDi للمبالغ والنسب والتواريخ والأسماء المختلطة (dir=auto وunicode-bidi)، وخط عربي بارتفاع سطر مريح دون تحويل لحالة الأحرف، مع التحقق عبر تدقيقَي العربية واليابانية.",
-      "كل ما عدا ذلك محفوظ: الحسابات والتحقق والتخزين والشاشات والميزات دون تغيير؛ 61 اختبارًا للوحدة، والترجمة (2,259 مفتاحًا x 7 لغات)، والمخطط/العملات، وفحص عدم استخدام الرموز التعبيرية، وجميع حزم Playwright ناجحة."
+      "اقتراض المال: أصبحت قائمة الإضافة السريعة تتضمن «اقتراض المال»، كما أصبح في الخطة > الديون زر «اقتراض المال». أدخل اسم من أقرضك والمبلغ والتاريخ والمحفظة التي تستلم المال. يُحفظ المبلغ كدين من نوع «عائلة أو صديق» مع حركة مرتبطة في النشاط، ويُضاف المال إلى المحفظة التي تختارها. نصيحة: اختر محفظة توفير لإبقاء المال المقترض بعيدًا عن مصروفك اليومي.",
+      "ثلاثة خيارات للسداد: الإعادة قبل تاريخ محدد (يُحجز المبلغ كاملًا عند الاستحقاق)، أو دفعات شهرية (مبلغ ثابت كل شهر مع يوم استحقاق)، أو بلا موعد نهائي ثابت (لا يُحجز أي مبلغ تلقائيًا؛ سدّد عندما تقرّر من الخطة > الديون). يُوسم الاقتراض بلا موعد ثابت بأنه «مرن» ويُستبعد من توقعات السداد.",
+      "تذكيرات محلية ودّية اختيارية: يمكنك تفعيلها من بطاقة في الرئيسية أو جرس الشريط العلوي أو الإعدادات > الإشعارات والتذكيرات. يطلب Solvent أولًا إذن إشعارات النظام ولا يرسل أي إشعار قبل موافقتك.",
+      "عشرة أنواع من التذكيرات تتحكم بها: جاهزية مبلغ اليوم، وتسجيل المصروفات إن لم تسجّل أي مصروف اليوم، والفواتير والاشتراكات، والديون والأموال المقترضة، ويوم الراتب والدخل المتوقع، ومتابعات الدورة، ومتابعات الأهداف، والمراجعة المالية الأسبوعية، وتذكير النسخ الاحتياطي، وتنبيهات الحدّ والخطة. كل تذكير قصير وودّي ومترجم.",
+      "صندوق وارد للتذكيرات وإشعار تجريبي وتنبيهات Android المحلية: يفتح الجرس أحدث التذكيرات مع زر لإرسال إشعار تجريبي. على Android تُجدول التذكيرات محليًا على هاتفك وتُستعاد بعد إعادة التشغيل أو تحديث التطبيق، لتصل حتى إذا كان Solvent مغلقًا. في المتصفح أو تطبيق PWA تظهر أثناء فتح Solvent أو بعد تثبيته، بعد منح الإذن. تتبع التذكيرات لغة التطبيق، بما فيها العربية واتجاه RTL، وتتحدث عند تغيير اللغة.",
+      "كل ما عدا ذلك محفوظ: الحسابات والتحقق والتخزين والأذونات والشاشات والميزات دون تغيير. 70 اختبارًا للوحدة، والترجمة (2,390 مفتاحًا x 7 لغات)، والمخطط والعملات، وفحوص عدم استخدام الرموز التعبيرية، وجميع حزم Playwright التسع ناجحة. لا يزال تسليم الإشعارات الأصلي بحاجة إلى التحقق على جهاز حقيقي."
     ],
     "de": [
-      "Vollständiges visuelles Redesign: Schiefer-Indigo-Palette, helles Alabaster-Theme und dunkles Nachtblau-Theme, erhabene weiße Karten, weichere Typografie und Abstände auf allen Ansichten.",
-      "Neue Startübersicht: Umschalter Heute / Woche / Zyklus, große Kennzahl (Ausgaben bzw. heute verfügbar) mit 7-Tage-Minidiagramm, Kategorieaufschlüsselung mit Balken und Prozenten + Alle anzeigen, Kacheln Einnahmen / Ausgaben mit Veränderung zur Vorperiode, Statuskarte (Ziel, Schulden oder Zyklus) mit Status-Pille, Summen unter Ihr Geld, Letzte Aktivität und Demnächst.",
-      "Kauftitel: Beim Schnellerfassen gibt es ein hervorgehobenes Feld Artikel / Bezeichnung des Einkaufs neben Geschäft, Kategorie, Geldbörse, Datum, Notiz, Splits und Essenziell. Start und Aktivität zeigen zuerst das Gekaufte (Geschäft, Kategorie und Datum als Kontext); ältere Einträge greifen ohne Datenänderung auf Notiz, Kategorie oder Geschäft zurück. CSV-Import/Export und Transaktionsdetails unterstützen Titel ebenfalls.",
-      "Navigation: Die untere Leiste ist jetzt Start, Aktivität, zentrales +, Plan, Mehr. Das + öffnet Schnell hinzufügen für Ausgabe, Einnahme, Überweisung, Rechnung, Schuld/Kredit und Zielbeitrag (mit den bestehenden Editoren und dem Beitrags-Dialog). Simulieren liegt jetzt unter Mehr und bleibt über „Kann ich mir das leisten?“ und ?tab=simulate erreichbar.",
-      "Arabisch und RTL: logische Eigenschaften, gespiegelte Symbole, Fortschrittsringe und Trendpfeile, BiDi-Isolation für Beträge, Prozente, Daten und gemischtsprachige Namen (dir=auto, unicode-bidi), arabische Typografie mit komfortabler Zeilenhöhe ohne Großschreibung, geprüft durch Arabisch- und Japanisch-Audits.",
-      "Alles andere bleibt erhalten: Berechnungen, Validierung, Speicherung, Ansichten und Funktionen unverändert; 61 Unit-Tests, i18n (2.259 Schlüssel x 7 Sprachen), Schema/Währungen, kein Emoji und alle Playwright-Suiten bestehen."
+      "Geld leihen: Schnell hinzufügen enthält jetzt Geld leihen, und unter Plan > Schulden gibt es eine Schaltfläche Geld leihen. Geben Sie an, wer das Geld geliehen hat, dazu Betrag, Datum und die Geldbörse, die das Geld erhält. Es wird als Schuld bei Familie oder Freund mit einem verknüpften Eintrag in Aktivität gespeichert, und das Geld wird der gewählten Geldbörse gutgeschrieben. Tipp: Wählen Sie eine Geldbörse für Ersparnisse, damit geliehenes Geld nicht zu Ihrem täglichen Ausgabenrahmen zählt.",
+      "Drei Rückzahlungswege: bis zu einem Datum zurückzahlen (der volle Betrag wird bei Fälligkeit reserviert), Monatszahlungen (ein fester Betrag pro Monat mit einem Fälligkeitstag) oder keine feste Frist (nichts wird automatisch reserviert; zahlen Sie, wann Sie möchten, unter Plan > Schulden). Geliehenes Geld ohne feste Frist wird als Flexibel markiert und aus den Tilgungsprognosen herausgehalten.",
+      "Freundliche lokale Erinnerungen sind optional: Eine Karte auf Start, die Glocke oben und Einstellungen > Benachrichtigungen und Erinnerungen schalten sie ein. Solvent fragt zuerst nach der Berechtigung für Systembenachrichtigungen und sendet nie eine Benachrichtigung, bevor Sie zustimmen.",
+      "Zehn Erinnerungsarten in Ihrer Hand: Tageslimit bereit, Ausgaben eintragen, falls heute noch keine erfasst wurden, Rechnungen und Abos, Schulden und geliehenes Geld, Zahltag und erwartetes Einkommen, Zyklus-Check-ins, Ziel-Check-ins, wöchentlicher Geldrückblick, Backup-Erinnerung sowie Limit- und Planhinweise. Jede Erinnerung ist kurz, freundlich und übersetzt.",
+      "Erinnerungsposteingang, Testbenachrichtigung und lokale Android-Alarme: Die Glocke öffnet die letzten Erinnerungen mit einer Schaltfläche zum Senden einer Testbenachrichtigung. Auf Android werden Erinnerungen lokal auf Ihrem Telefon geplant und nach Neustart oder App-Update wiederhergestellt, sodass sie auch ankommen, wenn Solvent geschlossen ist. Im Browser oder als PWA erscheinen sie nach der Berechtigung, solange Solvent geöffnet oder installiert ist. Erinnerungen folgen der App-Sprache, auch Arabisch mit RTL, und werden beim Sprachwechsel aktualisiert.",
+      "Alles andere bleibt erhalten: Berechnungen, Validierung, Speicherung, Berechtigungen, Ansichten und Funktionen sind unverändert. 70 Unit-Tests, i18n (2.390 Schlüssel x 7 Sprachen), Schema/Währungen, Emoji-Prüfungen und alle 9 Playwright-Suiten bestehen. Die native Zustellung von Benachrichtigungen muss noch auf einem echten Gerät geprüft werden."
     ],
     "zh-Hans": [
-      "全面视觉重构：采用冷峻的石板蓝与靛蓝色系，浅色雪花石膏主题与深海军蓝深色主题，白色悬浮卡片，所有界面的字体与间距更柔和。",
-      "全新首页概览：今日 / 本周 / 周期 切换，主数字（支出或今日可安心花费）配最近 7 天迷你趋势图，按类别显示进度条与百分比的支出明细及「查看全部」，收入 / 支出对比卡片（含较上一周期变化），目标、债务或周期状态卡片与状态标签，「您的钱」合计，最近记录与即将到来。",
-      "购买标题：快速记账新增醒目的「商品 / 购买标题」字段，同时保留商店、类别、钱包、日期、备注、拆分与「必要」标记。首页和明细优先显示买的是什么（商店、类别、日期作为辅助信息）；旧记录依次回退到备注、类别或商店，且不改动已存数据。CSV 导入导出与交易详情也支持标题。",
-      "导航：底栏调整为首页、明细、居中 +、计划、更多。+ 按钮打开「快速添加」，可记录支出、收入、转账、账单、债务/贷款和存入目标（直接打开现有编辑器和存入面板）。模拟功能移至「更多」，仍可从首页「我买得起吗？」与 ?tab=simulate 进入。",
-      "阿拉伯语与 RTL：全面使用逻辑属性，镜像图标、进度环与趋势箭头，使用 dir=auto 与 unicode-bidi 隔离金额、百分比、日期和混合语言名称，阿拉伯语字体行高舒适且不做强制大写，并通过阿拉伯语与日语审查。",
-      "其余全部保留：计算、校验、持久化、界面与功能均未改动；61 个单元测试、国际化（2,259 个键 x 7 种语言）、数据库结构与货币、无表情符号检查及全部 Playwright 测试均通过。"
+      "借钱：快速添加中新增「借钱」，计划 > 债务中也有「借钱」按钮。填写出借人、金额、日期和接收这笔钱的钱包。它会保存为一笔「家人或朋友」债务，并在明细中生成一条关联记录，钱会加入你选择的钱包。小提示：选择储蓄钱包，借来的钱就不会计入每日支出。",
+      "三种还款方式：在指定日期前归还（到期时预留全部金额）、每月还款（每月固定金额并设置还款日），或没有固定期限（不会自动预留；你决定何时还款，在计划 > 债务中操作）。没有固定期限的借款会标记为「灵活」，不计入还清预测。",
+      "贴心的本地提醒由你选择开启：首页卡片、顶栏铃铛和设置 > 通知和提醒都可以开启。Solvent 会先请求系统通知权限，在你允许之前绝不会发送任何通知。",
+      "十种由你控制的提醒：今日可用金额已就绪、今天还没记账时提醒记账、账单和订阅、债务和借款、发薪日和预计收入、周期提醒、目标进度、每周财务回顾、备份提醒，以及额度和计划提醒。每条提醒都简短、贴心并已本地化。",
+      "提醒收件箱、测试通知和 Android 本地闹钟：点击铃铛可查看最近提醒，并发送测试通知。在 Android 上，提醒会安排在手机本地，并在重启或更新应用后恢复，因此即使 Solvent 已关闭也会送达。在浏览器或 PWA 中，允许通知后，Solvent 打开或已安装时提醒会出现。提醒会跟随应用语言（包括阿拉伯语 RTL），切换语言后自动更新。",
+      "其余全部保留：计算、校验、持久化、权限、界面和功能均未改变。70 个单元测试、国际化（2,390 个键 x 7 种语言）、数据库结构与货币、无表情符号检查及全部 9 个 Playwright 测试套件均通过。原生通知送达仍需在真机上验证。"
     ],
     "zh-Hant": [
-      "全面視覺重構：採用沉穩的石板藍與靛藍色系，淺色雪花石膏主題與深海軍藍深色主題，白色懸浮卡片，所有介面的字體與間距更柔和。",
-      "全新首頁概覽：今日 / 本週 / 週期 切換，主數字（支出或今日可安心花費）搭配最近 7 天迷你趨勢圖，按類別顯示進度條與百分比的支出明細及「查看全部」，收入 / 支出對比卡片（含較上一週期變化），目標、債務或週期狀態卡片與狀態標籤，「您的錢」合計，最近紀錄與即將到來。",
-      "購買標題：快速記帳新增醒目的「商品 / 購買標題」欄位，同時保留商店、類別、錢包、日期、備註、拆分與「必要」標記。首頁和明細優先顯示買了什麼（商店、類別、日期作為輔助資訊）；舊紀錄依序回退到備註、類別或商店，且不改動已存資料。CSV 匯入匯出與交易詳情也支援標題。",
-      "導覽：底欄調整為首頁、明細、置中 +、計畫、更多。+ 按鈕開啟「快速新增」，可記錄支出、收入、轉帳、帳單、債務/貸款和存入目標（直接開啟現有編輯器與存入面板）。模擬功能移至「更多」，仍可從首頁「我買得起嗎？」與 ?tab=simulate 進入。",
-      "阿拉伯語與 RTL：全面使用邏輯屬性，鏡像圖示、進度環與趨勢箭頭，使用 dir=auto 與 unicode-bidi 隔離金額、百分比、日期與混合語名稱，阿拉伯語字體行高舒適且不強制大寫，並通過阿拉伯語與日語審查。",
-      "其餘全部保留：計算、驗證、持久化、介面與功能均未改動；61 個單元測試、國際化（2,259 個鍵 x 7 種語言）、資料庫結構與貨幣、無表情符號檢查及全部 Playwright 測試均通過。"
+      "借錢：快速新增中新增「借錢」，計畫 > 債務中也有「借錢」按鈕。填寫出借人、金額、日期和接收這筆錢的錢包。它會儲存為一筆「家人或朋友」債務，並在明細中建立一筆關聯紀錄，錢會加入你選擇的錢包。小提示：選擇儲蓄錢包，借來的錢就不會計入每日支出。",
+      "三種還款方式：在指定日期前歸還（到期時預留全部金額）、每月還款（每月固定金額並設定還款日），或沒有固定期限（不會自動預留；你決定何時還款，在計畫 > 債務中操作）。沒有固定期限的借款會標記為「彈性」，不計入還清預測。",
+      "貼心的本機提醒由你選擇開啟：首頁卡片、頂欄鈴鐺和設定 > 通知與提醒都可以開啟。Solvent 會先要求系統通知權限，在你允許之前絕不會傳送任何通知。",
+      "十種由你控制的提醒：今日可用金額已準備好、今天還沒記帳時提醒記帳、帳單與訂閱、債務與借款、發薪日與預計收入、週期提醒、目標進度、每週財務回顧、備份提醒，以及額度與計畫提醒。每則提醒都簡短、貼心並已本地化。",
+      "提醒收件匣、測試通知和 Android 本機鬧鐘：點一下鈴鐺可查看最近提醒，並傳送測試通知。在 Android 上，提醒會安排在手機本機，並在重新啟動或更新應用程式後恢復，因此即使 Solvent 已關閉也會送達。在瀏覽器或 PWA 中，允許通知後，Solvent 開啟或已安裝時提醒就會出現。提醒會跟隨應用程式語言（包括阿拉伯語 RTL），切換語言後自動更新。",
+      "其餘全部保留：計算、驗證、持久化、權限、介面與功能均未改變。70 個單元測試、國際化（2,390 個鍵 x 7 種語言）、資料庫結構與貨幣、無表情符號檢查及全部 9 個 Playwright 測試套件均通過。原生通知送達仍需在實機上驗證。"
     ],
     "ja": [
-      "全面ビジュアルリニューアル：落ち着いたスレート＆インディゴの配色、明るいアラバスター調のライトテーマと深いネイビーのダークテーマ、浮かぶ白いカード、全画面でやわらかな文字組みと余白。",
-      "新しいホーム概要：今日 / 今週 / サイクル の切り替え、7 日間のミニ支出グラフ付きのメイン金額（支出または今日使える金額）、棒グラフと割合のカテゴリ別内訳＋「すべて見る」、前期間比付きの収入 / 支出タイル、目標・負債・サイクルのステータスカードと状態ラベル、「あなたのお金」の合計、最近の記録、これからの予定。",
-      "購入タイトル：クイック記録に「品名 / 購入タイトル」欄を追加し、店舗・カテゴリ・財布・日付・メモ・分割・必須フラグはそのまま保持。ホームと履歴では買ったものを主役にし、店舗・カテゴリ・日付を補足として表示します。古い記録はメモ、カテゴリ、店舗の順にフォールバックし、保存データは変更しません。CSV 入出力と取引詳細もタイトルに対応。",
-      "ナビゲーション：下部バーはホーム、履歴、中央の +、プラン、その他 に整理。+ は「クイック追加」を開き、支出・収入・振替・請求書・負債/ローン・目標への積み立てを既存の編集画面や積み立てシートで記録できます。シミュレートは「その他」に移動し、ホームの「買えるか確認」と ?tab=simulate からも利用可能です。",
-      "アラビア語と RTL：論理プロパティを徹底し、アイコン・進捗リング・傾向矢印を反転、金額・割合・日付・混在した名称を dir=auto と unicode-bidi で分離、行間をゆったり取ったアラビア語向け書体で大文字化を抑制し、アラビア語・日本語監査で確認。",
-      "その他はすべて維持：計算、検証、保存、画面、機能は変更なし。単体テスト 61 件、i18n（2,259 キー x 7 言語）、スキーマ/通貨、絵文字チェック、すべての Playwright スイートが成功しています。"
+      "お金を借りる：クイック追加に「お金を借りる」を追加し、プラン > 借入にも「お金を借りる」ボタンを用意しました。貸してくれた人、金額、日付、お金を受け取るウォレットを入力します。家族・友だちの借入として保存され、履歴に連動した記録が作られ、選んだウォレットにお金が追加されます。ヒント：貯蓄ウォレットを選ぶと、借りたお金は毎日の支出に含まれません。",
+      "返済方法は3つ：日付を決めて返す（期日に全額を取り分け）、毎月返済（毎月の固定額と返済日を設定）、期限なし（自動では何も取り分けず、プラン > 借入から好きなときに返済）。期限なしの借入は「自由」と表示され、完済予測からは除外されます。",
+      "やさしいローカルリマインダーは任意でオンにできます：ホームのカード、上部のベル、設定 > 通知とリマインダーから有効にできます。Solvent は最初にシステム通知の許可を求め、許可される前に通知を送ることはありません。",
+      "選べる10種類のリマインダー：今日の使える額のお知らせ、今日まだ支出を記録していないときの記録リマインダー、請求とサブスク、借入と借りたお金、給料日と見込み収入、周期のチェックイン、目標のチェックイン、週のお金の振り返り、バックアップのリマインダー、上限とプランのお知らせ。どれも短く、やさしく、翻訳されています。",
+      "リマインダー受信箱、テスト通知、Android のローカルアラーム：ベルを開くと最近のリマインダーとテスト通知ボタンが表示されます。Android ではリマインダーが端末内に予約され、再起動やアプリ更新後に復元されるため、Solvent を閉じていても届きます。ブラウザや PWA では、許可後に Solvent を開いている間（またはインストールしている間）に表示されます。リマインダーはアプリの言語（アラビア語の RTL を含む）に従い、言語を切り替えると更新されます。",
+      "その他はすべて維持：計算、検証、保存、権限、画面、機能は変更していません。単体テスト 70 件、i18n（2,390 キー x 7 言語）、スキーマ/通貨、絵文字チェック、9 つの Playwright スイートがすべて成功しています。ネイティブ通知の配信は実機での確認がまだ必要です。"
     ]
   },
   "apks": [
     {
       "abi": "arm64-v8a",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.4.0/solvent-1.4.0-arm64-v8a.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.5.0/solvent-1.5.0-arm64-v8a.apk",
       "mirrors": [],
-      "size": 7831751,
-      "sha256": "e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb",
+      "size": 7882495,
+      "sha256": "6ba52eaa466ba82b920e4be2675e20224618843d9a9791c27a00955e512f312d",
       "minSdk": 26
     },
     {
       "abi": "universal",
-      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.4.0/solvent-1.4.0-universal.apk",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.5.0/solvent-1.5.0-universal.apk",
       "mirrors": [],
-      "size": 7831751,
-      "sha256": "e7b2751d1649139c129c6acfe74587d2d1b12c4506542ad41303881484f810bb",
+      "size": 7882495,
+      "sha256": "6ba52eaa466ba82b920e4be2675e20224618843d9a9791c27a00955e512f312d",
       "minSdk": 26
     }
   ]
