@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "versionName": "1.6.1",
+  "versionCode": 1060100,
+  "publishedAt": "2026-12-30T11:48:05Z",
+  "minSdk": 26,
+  "priority": "normal",
+  "releaseNotes": {
+    "en": [
+      "Fixed the salary cycle on the first payday: if a payday cycle was saved earlier (for example payday on the 30th) but the old calendar-month cycle was still open, Solvent now repairs it on open and on date roll, so the 30th immediately starts the 30th-to-29th cycle with the full 31 days left instead of showing 2 days left.",
+      "Today's limit is recalculated for the corrected cycle, bills inside the new salary period are reserved, and past closed days stay in history. This works even when reopening the app on the same calendar day.",
+      "Everything else is preserved: 76 unit tests (including two legacy-cycle repair regressions), i18n (2,392 keys x 7 locales), all 10 Playwright suites, responsive audit 0 issues and Arabic/Japanese checks pass."
+    ],
+    "fr": [
+      "Correction du cycle de salaire dès le premier jour de paie : si un cycle de paie avait été enregistré plus tôt (par exemple paie le 30) alors que l'ancien cycle mensuel calendaire restait ouvert, Solvent le répare désormais à l'ouverture et au changement de date : le 30 lance immédiatement le cycle du 30 au 29 avec 31 jours restants au lieu d'en afficher 2.",
+      "Le montant du jour est recalculé pour le cycle corrigé, les factures de la nouvelle période de salaire sont réservées et les jours passés restent dans l'historique. Cela fonctionne même en rouvrant l'application le même jour.",
+      "Tout le reste est conservé : 76 tests unitaires (dont deux régressions de réparation d'ancien cycle), i18n (2 392 clés x 7 langues), les 10 suites Playwright, zéro débordement responsive et les contrôles arabe/japonais réussissent."
+    ],
+    "es": [
+      "Corregido el ciclo de salario desde el primer día de pago: si se guardó antes un ciclo de pago (por ejemplo, pago el día 30) pero el antiguo ciclo de mes calendario seguía abierto, Solvent ahora lo repara al abrir la app y al cambiar de fecha: el día 30 inicia de inmediato el ciclo del 30 al 29 con 31 días restantes en lugar de mostrar 2.",
+      "El límite de hoy se recalcula para el ciclo corregido, las facturas dentro del nuevo periodo de salario se reservan y los días pasados cerrados se conservan en el historial. Funciona incluso al reabrir la aplicación el mismo día.",
+      "Todo lo demás se conserva: 76 pruebas unitarias (incluidas dos regresiones de reparación de ciclos antiguos), i18n (2.392 claves x 7 idiomas), las 10 suites de Playwright, cero desbordamientos responsive y controles en árabe y japonés."
+    ],
+    "ar": [
+      "إصلاح دورة الراتب من أول يوم راتب: إذا حُفظت دورة راتب سابقاً (مثلاً الراتب يوم 30) بينما ظلت دورة الشهر الميلادي القديمة مفتوحة، يصلحها Solvent الآن عند الفتح وعند تغيّر التاريخ، فيبدأ يوم 30 فوراً دورة من 30 إلى 29 مع 31 يوماً متبقياً بدلاً من عرض يومين فقط.",
+      "يُعاد حساب مبلغ اليوم للدورة المصححة، وتُحجز الفواتير الواقعة داخل فترة الراتب الجديدة، وتبقى الأيام المغلقة السابقة في السجل. يعمل ذلك حتى عند إعادة فتح التطبيق في اليوم نفسه.",
+      "كل ما عدا ذلك محفوظ: 76 اختبارًا للوحدة (منها اختباران لإصلاح الدورات القديمة)، والترجمة (2,392 مفتاحًا x 7 لغات)، وجميع حزم Playwright العشر، وتدقيق responsive بلا تجاوزات، وتدقيق العربية واليابانية."
+    ],
+    "de": [
+      "Gehaltszyklus am ersten Zahltag korrigiert: Wurde ein Zahltag-Zyklus (zum Beispiel Zahltag am 30.) früher gespeichert, während der alte Kalendermonats-Zyklus noch offen war, repariert Solvent das jetzt beim Öffnen und beim Datumswechsel: Der 30. startet sofort den Zyklus vom 30. bis 29. mit 31 verbleibenden Tagen statt 2.",
+      "Das heutige Limit wird für den korrigierten Zyklus neu berechnet, Rechnungen im neuen Gehaltszeitraum werden reserviert und vergangene abgeschlossene Tage bleiben im Verlauf. Das funktioniert auch beim erneuten Öffnen der App am selben Tag.",
+      "Alles andere bleibt erhalten: 76 Unit-Tests (darunter zwei Regressionstests zur Reparatur alter Zyklen), i18n (2.392 Schlüssel x 7 Sprachen), alle 10 Playwright-Suiten, responsive ohne Überläufe sowie Arabisch-/Japanisch-Prüfungen bestehen."
+    ],
+    "zh-Hans": [
+      "修复首个发薪日的薪资周期：如果之前已保存发薪周期（例如 30 日发薪），但旧的日历月周期仍未结束，Solvent 现在会在打开应用和日期变化时自动修复，30 日会立即开始 30 日至 29 日的周期并显示剩余 31 天，而不是 2 天。",
+      "今日额度会按修正后的周期重新计算，新薪资周期内的账单会被预留，过去已结束的日期仍保留在历史记录中。同一天重新打开应用也会生效。",
+      "其余全部保留：76 个单元测试（包括两个旧周期修复回归测试）、国际化（2,392 个键 x 7 种语言）、全部 10 个 Playwright 测试套件、响应式零溢出以及阿拉伯语/日语检查均通过。"
+    ],
+    "zh-Hant": [
+      "修正首個發薪日的薪資週期：如果之前已儲存發薪週期（例如 30 日發薪），但舊的行事曆月週期仍未結束，Solvent 現在會在開啟應用程式和日期變更時自動修正，30 日會立即開始 30 日至 29 日的週期並顯示剩餘 31 天，而不是 2 天。",
+      "今日額度會依修正後的週期重新計算，新薪資週期內的帳單會被預留，過去已結束的日期仍保留在歷史紀錄中。同一天重新開啟應用程式也會生效。",
+      "其餘全部保留：76 個單元測試（包括兩個舊週期修正回歸測試）、國際化（2,392 個鍵 x 7 種語言）、全部 10 個 Playwright 測試套件、響應式零溢出以及阿拉伯語/日語檢查均通過。"
+    ],
+    "ja": [
+      "給料日当日の給料期間を修正：以前に給料日サイクル（例：30 日が給料日）を保存したものの、古いカレンダー月の周期がまだ開いていた場合、Solvent は起動時と日付変更時に自動で修復します。30 日になるとすぐに 30 日～29 日の周期が始まり、残り 2 日ではなく残り 31 日と表示されます。",
+      "今日の上限は修正後の周期で再計算され、新しい給料期間内の請求は取り分けられ、過去の終了した日々は履歴に残ります。同じ暦日にアプリを開き直した場合も動作します。",
+      "その他はすべて維持：単体テスト 76 件（古い周期の修復回帰テスト 2 件を含む）、i18n（2,392 キー x 7 言語）、10 個の Playwright スイート、レスポンシブのオーバーフロー 0 件、アラビア語・日本語チェックがすべて成功しています。"
+    ]
+  },
+  "apks": [
+    {
+      "abi": "arm64-v8a",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.6.1/solvent-1.6.1-arm64-v8a.apk",
+      "mirrors": [],
+      "size": 7884119,
+      "sha256": "e1948c6d741b36c0b86a17b35d41f8c78acf7091831d9db13f0bb4bb110d2617",
+      "minSdk": 26
+    },
+    {
+      "abi": "universal",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.6.1/solvent-1.6.1-universal.apk",
+      "mirrors": [],
+      "size": 7884119,
+      "sha256": "e1948c6d741b36c0b86a17b35d41f8c78acf7091831d9db13f0bb4bb110d2617",
+      "minSdk": 26
+    }
+  ]
+}
