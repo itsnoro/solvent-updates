@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "versionName": "1.6.0",
+  "versionCode": 1060000,
+  "publishedAt": "2026-12-30T11:06:32Z",
+  "minSdk": 26,
+  "priority": "normal",
+  "releaseNotes": {
+    "en": [
+      "Salary period cycle: in Plan > Cycle & rollover choose Salary period (payday to day before next payday) and enter your payday day, for example 30. The sheet previews your cycle live (for example Dec 30, 2026 to Jan 29, 2027), so a payday on the 30th runs from the 30th to the 29th.",
+      "Cycle changes now apply immediately: the current cycle is recalculated from your chosen payday, past days stay in your history, and Home and the breakdown show the new cycle dates. Days 29-31 clamp to the last day in shorter months.",
+      "Phone timezone following: Solvent always uses your phone's current timezone on launch, on resume/focus and while the app is open. When the phone timezone changes, today's date, active cycle, daily limits and reminders move with it automatically, forward or backward, and Settings shows the active phone timezone.",
+      "Restored backups adopt the phone's current timezone instead of the timezone stored in the backup, and future planned cycles regenerate under the new schedule.",
+      "Preserved and verified: 74 unit tests, i18n (2,392 keys x 7 locales), schema/currency, no-emoji checks and all 10 Playwright suites pass, including a new salary-cycle and timezone end-to-end suite, zero responsive overflow issues and Arabic/Japanese checks."
+    ],
+    "fr": [
+      "Cycle de salaire : dans Plan > Cycle et rollover, choisissez Période de salaire (du jour de paie à la veille de la paie suivante) et saisissez votre jour de paie, par exemple 30. La feuille affiche un aperçu en direct de votre cycle (par exemple du 30 déc. 2026 au 29 janv. 2027) : une paie le 30 va donc du 30 au 29.",
+      "Les changements de cycle s'appliquent désormais immédiatement : le cycle en cours est recalculé à partir de votre jour de paie choisi, les jours passés restent dans votre historique et l'Accueil ainsi que le détail affichent les nouvelles dates du cycle. Les jours 29 à 31 correspondent au dernier jour des mois plus courts.",
+      "Suivi du fuseau horaire du téléphone : Solvent utilise toujours le fuseau horaire actuel de votre téléphone au lancement, à la reprise ou au focus et pendant que l'application est ouverte. Quand le fuseau du téléphone change, la date du jour, le cycle actif, les limites quotidiennes et les rappels suivent automatiquement, en avant comme en arrière, et les Paramètres affichent le fuseau actif du téléphone.",
+      "Les sauvegardes restaurées adoptent le fuseau horaire actuel du téléphone au lieu de celui enregistré dans la sauvegarde, et les cycles futurs prévus sont régénérés selon le nouveau calendrier.",
+      "Tout est préservé et vérifié : 74 tests unitaires, i18n (2 392 clés x 7 langues), schéma/devises, contrôles sans emoji et les 10 suites Playwright réussissent, dont une nouvelle suite de bout en bout sur le cycle de salaire et le fuseau horaire, zéro débordement responsive et des contrôles en arabe et en japonais."
+    ],
+    "es": [
+      "Ciclo de salario: en Plan > Ciclo y rollover, elija Periodo de salario (del día de pago a la víspera del siguiente) e indique su día de pago, por ejemplo 30. La hoja muestra una vista previa en vivo de su ciclo (por ejemplo, del 30 dic 2026 al 29 ene 2027), así que un pago el día 30 va del 30 al 29.",
+      "Los cambios de ciclo ahora se aplican de inmediato: el ciclo actual se recalcula desde su día de pago elegido, los días pasados se conservan en su historial y Inicio y el desglose muestran las nuevas fechas del ciclo. Los días 29 a 31 usan el último día de los meses más cortos.",
+      "Seguimiento de la zona horaria del teléfono: Solvent usa siempre la zona horaria actual de su teléfono al iniciar, al volver a la app o recibir el foco y mientras está abierta. Si cambia la zona horaria del teléfono, la fecha de hoy, el ciclo activo, los límites diarios y los recordatorios se mueven automáticamente, hacia delante o hacia atrás, y Ajustes muestra la zona horaria activa del teléfono.",
+      "Las copias restauradas adoptan la zona horaria actual del teléfono en lugar de la guardada en la copia, y los ciclos futuros previstos se regeneran con el nuevo calendario.",
+      "Todo se conserva y verifica: 74 pruebas unitarias, i18n (2.392 claves x 7 idiomas), esquema/monedas, controles sin emoji y las 10 suites de Playwright pasan, incluida una nueva suite de extremo a extremo de ciclo de salario y zona horaria, cero desbordamientos responsive y controles en árabe y japonés."
+    ],
+    "ar": [
+      "دورة الراتب: في الخطة > الدورة والترحيل، اختر «فترة الراتب (من يوم الراتب إلى اليوم السابق للراتب التالي)» وأدخل يوم الراتب، مثلاً 30. تعرض النافذة معاينة مباشرة لدورتك (مثلاً من 30 ديسمبر 2026 إلى 29 يناير 2027)، لذا فإن الراتب يوم 30 يعني دورة من 30 إلى 29.",
+      "تغييرات الدورة تُطبَّق الآن فوراً: تُعاد حسابات الدورة الحالية انطلاقاً من يوم الراتب الذي اخترته، وتبقى الأيام السابقة في سجلك، وتعرض الرئيسية والتفصيل تواريخ الدورة الجديدة. الأيام 29–31 تُحسب بآخر يوم في الأشهر الأقصر.",
+      "متابعة المنطقة الزمنية للهاتف: يستخدم Solvent دائماً المنطقة الزمنية الحالية لهاتفك عند التشغيل وعند العودة إلى التطبيق وأثناء فتحه. وعند تغيّر منطقة الهاتف الزمنية يتغير تاريخ اليوم والدورة النشطة والحدود اليومية والتذكيرات تلقائياً، للأمام أو للخلف، وتعرض الإعدادات المنطقة الزمنية النشطة للهاتف.",
+      "النسخ الاحتياطية المستعادة تتبنى المنطقة الزمنية الحالية للهاتف بدلاً من المنطقة المحفوظة في النسخة، وتُعاد توليد الدورات المستقبلية المخططة وفق الجدول الجديد.",
+      "كل شيء محفوظ ومُتحقَّق منه: 74 اختبارًا للوحدة، والترجمة (2,392 مفتاحًا x 7 لغات)، والمخطط والعملات، وفحوص عدم استخدام الرموز التعبيرية، وجميع حزم Playwright العشر ناجحة، بما فيها حزمة جديدة شاملة لدورة الراتب والمنطقة الزمنية، دون أي تجاوز responsive، مع تدقيق العربية واليابانية."
+    ],
+    "de": [
+      "Gehaltszeitraum: Wählen Sie unter Plan > Zyklus & Rollover den Gehaltszeitraum (vom Zahltag bis zum Tag vor dem nächsten Zahltag) und geben Sie Ihren Zahltag ein, zum Beispiel 30. Der Dialog zeigt eine Live-Vorschau Ihres Zyklus (zum Beispiel 30. Dez. 2026 bis 29. Jan. 2027); ein Zahltag am 30. läuft also vom 30. bis zum 29.",
+      "Zyklusänderungen gelten jetzt sofort: Der aktuelle Zyklus wird ab Ihrem gewählten Zahltag neu berechnet, vergangene Tage bleiben in Ihrem Verlauf, und Start sowie die Aufschlüsselung zeigen die neuen Zyklusdaten. Tage 29–31 verwenden in kürzeren Monaten den letzten Tag.",
+      "Zeitzone des Telefons folgen: Solvent verwendet beim Start, bei Rückkehr/Fokus und während die App geöffnet ist immer die aktuelle Zeitzone Ihres Telefons. Ändert sich die Telefon-Zeitzone, verschieben sich das heutige Datum, der aktive Zyklus, Tageslimits und Erinnerungen automatisch mit, vorwärts wie rückwärts, und die Einstellungen zeigen die aktive Telefon-Zeitzone.",
+      "Wiederhergestellte Backups übernehmen die aktuelle Telefon-Zeitzone statt der im Backup gespeicherten, und künftige geplante Zyklen werden nach dem neuen Zeitplan neu erzeugt.",
+      "Alles bleibt erhalten und geprüft: 74 Unit-Tests, i18n (2.392 Schlüssel x 7 Sprachen), Schema/Währungen, Emoji-Prüfungen und alle 10 Playwright-Suiten bestehen, einschließlich einer neuen End-to-End-Suite für Gehaltszyklus und Zeitzone, ohne responsive Überläufe und mit Arabisch-/Japanisch-Prüfungen."
+    ],
+    "zh-Hans": [
+      "薪资周期：在计划 > 周期与结转中选择「薪资周期（发薪日到下次发薪日前一天）」，并填写发薪日，例如 30。面板会实时预览你的周期（例如 2026 年 12 月 30 日至 2027 年 1 月 29 日），所以每月 30 日发薪时，周期就是从 30 日到 29 日。",
+      "周期更改现在立即生效：当前周期会从你选择的发薪日重新计算，过去的日期仍保留在历史记录中，首页和明细会显示新的周期日期。每月 29–31 日在较短月份中按当月最后一天计算。",
+      "跟随手机时区：Solvent 在启动、返回/获得焦点以及打开期间始终使用手机当前时区。当手机时区变化时，今天的日期、当前周期、每日额度和提醒都会自动向前或向后调整，设置中会显示当前手机时区。",
+      "恢复的备份会采用手机当前时区，而不是备份中保存的时区；未来计划的周期会按新日程重新生成。",
+      "其余全部保留并已验证：74 个单元测试、国际化（2,392 个键 x 7 种语言）、数据库结构与货币、无表情符号检查以及全部 10 个 Playwright 测试套件均通过，包括新增的薪资周期与时区端到端测试、响应式零溢出以及阿拉伯语/日语检查。"
+    ],
+    "zh-Hant": [
+      "薪資週期：在計畫 > 週期與結轉中選擇「薪資週期（發薪日到下次發薪日前一天）」，並填寫發薪日，例如 30。面板會即時預覽你的週期（例如 2026 年 12 月 30 日至 2027 年 1 月 29 日），所以每月 30 日發薪時，週期就是從 30 日到 29 日。",
+      "週期變更現在立即生效：目前週期會從你選擇的發薪日重新計算，過去的日期仍保留在歷史紀錄中，首頁和明細會顯示新的週期日期。每月 29–31 日在較短月份中按當月最後一天計算。",
+      "跟隨手機時區：Solvent 在啟動、返回/取得焦點以及開啟期間始終使用手機目前時區。當手機時區改變時，今天的日期、目前週期、每日額度和提醒都會自動往前或往後調整，設定中會顯示目前手機時區。",
+      "還原的備份會採用手機目前時區，而不是備份中儲存的時區；未來預定的週期會依新排程重新產生。",
+      "其餘全部保留並已驗證：74 個單元測試、國際化（2,392 個鍵 x 7 種語言）、資料庫結構與貨幣、無表情符號檢查以及全部 10 個 Playwright 測試套件均通過，包括新增的薪資週期與時區端對端測試、響應式零溢出以及阿拉伯語/日語檢查。"
+    ],
+    "ja": [
+      "給料期間：「プラン > 周期とロールオーバー」で「給料期間（給料日から次の給料日の前日まで）」を選び、給料日を入力します（例：30）。シートには周期のプレビューがすぐ表示され（例：2026 年 12 月 30 日～2027 年 1 月 29 日）、30 日が給料日なら 30 日から 29 日までの周期になります。",
+      "周期の変更がすぐに反映されるようになりました：現在の周期は選んだ給料日から再計算され、過去の日々は履歴に残り、ホームと内訳に新しい周期の日付が表示されます。29～31 日は短い月では月末日になります。",
+      "端末のタイムゾーンに追従：Solvent は起動時、復帰・フォーカス時、アプリを開いている間ずっと端末の現在のタイムゾーンを使います。端末のタイムゾーンが変わると、今日の日付・現在の周期・1 日の上限・リマインダーが自動で前後に移動し、設定に現在の端末タイムゾーンが表示されます。",
+      "復元したバックアップは保存されていたタイムゾーンではなく端末の現在のタイムゾーンを使い、今後の予定された周期は新しいスケジュールで再生成されます。",
+      "その他はすべて維持・検証済み：単体テスト 74 件、i18n（2,392 キー x 7 言語）、スキーマ/通貨、絵文字チェック、10 個の Playwright スイートがすべて成功（給料期間とタイムゾーンの新しい E2E スイート、レスポンシブのオーバーフロー 0 件、アラビア語・日本語チェックを含む）。"
+    ]
+  },
+  "apks": [
+    {
+      "abi": "arm64-v8a",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.6.0/solvent-1.6.0-arm64-v8a.apk",
+      "mirrors": [],
+      "size": 7883951,
+      "sha256": "dc9742c63bdefdc8869eb6fcf22c30c3763db9bdd4a142c91c87050cac327ce2",
+      "minSdk": 26
+    },
+    {
+      "abi": "universal",
+      "url": "https://github.com/itsnoro/solvent-updates/releases/download/v1.6.0/solvent-1.6.0-universal.apk",
+      "mirrors": [],
+      "size": 7883951,
+      "sha256": "dc9742c63bdefdc8869eb6fcf22c30c3763db9bdd4a142c91c87050cac327ce2",
+      "minSdk": 26
+    }
+  ]
+}
